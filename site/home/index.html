@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Late Activation · Keep the reward gain, keep the diversity</title>
+<meta name="description" content="Late activation runs the base model on the first, high-noise steps of sampling and the RL-tuned adapter only below a noise level. Code, tables and reproduction steps.">
+<link rel="canonical" href="https://flopwise.github.io/late-activation/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Late Activation">
+<meta property="og:title" content="Late Activation · Keep the reward gain, keep the diversity">
+<meta property="og:description" content="Switch the RL-tuned adapter on below a noise level. Code, tables and reproduction steps.">
+<meta property="og:url" content="https://flopwise.github.io/late-activation/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@graph": [
+  { "@type": "SoftwareSourceCode", "name": "Late Activation",
+    "codeRepository": "https://github.com/FlopWise/late-activation", "license": "https://www.apache.org/licenses/LICENSE-2.0",
+    "programmingLanguage": "Python" },
+  { "@type": "ScholarlyArticle", "headline": "Late Activation: A Better Reward–Diversity Trade-off for RL-Tuned Flow Models",
+    "author": [{ "@type": "Person", "name": "Runguo Li" }, { "@type": "Person", "name": "Zijia Wang" },
+      { "@type": "Person", "name": "Minglei Wang" }, { "@type": "Person", "name": "Aizierjiang Aiersilan" },
+      { "@type": "Person", "name": "Liang He" }, { "@type": "Person", "name": "Xi Xiao" },
+      { "@type": "Person", "name": "Zixia Wang" }, { "@type": "Person", "name": "Dezhen Lu" },
+      { "@type": "Person", "name": "Qingpo Wu" }] }
+] }
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%233346d3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+<script src="data/facts.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="lockup" href="#top">Late Activation</a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#method">Method</a><a href="#start">Start</a><a href="#results">Results</a><a href="#evidence">Evidence</a><a href="#cite">Cite</a>
+    </nav>
+    <a class="btn btn--ghost btn--s" href="https://github.com/FlopWise/late-activation" rel="noopener">GitHub</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap hero__grid">
+    <div>
+      <h1 class="hero__h" id="hero-h">Late activation keeps most of the reward gain and restores diversity.</h1>
+      <p class="hero__sub">Sample the first, high-noise steps with the base model and switch the RL-tuned adapter on only below a noise level.</p>
+      <p class="hero__cta">
+        <a class="btn btn--acc" href="https://github.com/FlopWise/late-activation" rel="noopener">Open on GitHub</a>
+        <a class="btn btn--ghost" href="#start">Quick start</a>
+      </p>
+      <ol class="pillars">
+        <li><b><span data-v="gain"></span></b> of the reward gain kept at τ = 0.96 (paper-scale NFT)</li>
+        <li><b><span data-v="div"></span></b> CLIP diversity against NFT's</li>
+        <li><b><span data-v="drift"></span></b> drift from the base model</li>
+        <li><b><span data-v="passes"></span></b> network evaluation per step, as the base model</li>
+      </ol>
+    </div>
+    <figure class="hero__fig">
+      <svg viewBox="0 0 520 220" role="img" aria-labelledby="sched-t sched-d">
+        <title id="sched-t">Sampling schedule</title>
+        <desc id="sched-d">A horizontal bar from noise (left, t = 1) to clean image (right, t = 0). The left part, above the threshold τ, is sampled by the base model. The right part, below τ, is sampled by the RL-tuned adapter.</desc>
+        <rect x="40" y="70" width="300" height="50" rx="6" fill="#eef0f4" stroke="#c9cdd6"/>
+        <rect x="340" y="70" width="140" height="50" rx="6" fill="#3346d3"/>
+        <line x1="340" y1="56" x2="340" y2="134" stroke="#16181d" stroke-dasharray="4 4"/>
+        <text x="340" y="48" text-anchor="middle" font-size="15" fill="#16181d">τ</text>
+        <text x="190" y="101" text-anchor="middle" font-size="15" fill="#2b2f38">base model</text>
+        <text x="410" y="101" text-anchor="middle" font-size="15" fill="#ffffff">adapter</text>
+        <text x="40" y="160" font-size="13" fill="#5b616e">t = 1 (noise)</text>
+        <text x="480" y="160" text-anchor="end" font-size="13" fill="#5b616e">t = 0 (image)</text>
+        <text x="260" y="196" text-anchor="middle" font-size="13" fill="#5b616e">The adapter is active only for t ≤ τ.</text>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="method" aria-labelledby="method-h">
+  <div class="wrap">
+    <header class="sh">
+      <p class="eyebrow"><span>01</span>Method</p>
+      <h2 class="sh__h" id="method-h">Switch the adapter on below a noise level, not at the start.</h2>
+      <p class="sh__lead">The base model draws the layout. The adapter refines detail, where the reward signal does its work.</p>
+    </header>
+    <div class="bento">
+      <div class="card"><p class="cardlabel">Schedule</p>
+        <p>The adapter is active for noise levels t ≤ τ. Above τ the base model samples, so the early steps keep the diversity of the base model.</p>
+        <a class="ev" href="https://github.com/FlopWise/late-activation/blob/main/src/visual_rl/diagnostics/heldout_eval.py">src/visual_rl/diagnostics/heldout_eval.py</a></div>
+      <div class="card"><p class="cardlabel">Cost</p>
+        <p>One network evaluation per step, the same as the base model and the NFT adapter. The two-pass alternatives in the table (AIG-u, velocity weight) cost twice as much.</p>
+        <a class="ev" href="https://github.com/FlopWise/late-activation/blob/main/paper/tables/perceptual16_matched.tex">paper/tables/perceptual16_matched.tex</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="start" aria-labelledby="start-h">
+  <div class="wrap">
+    <header class="sh">
+      <p class="eyebrow"><span>02</span>Start</p>
+      <h2 class="sh__h" id="start-h">Regenerate every table from the shipped results in four commands.</h2>
+    </header>
+    <div class="bento">
+      <div class="term">
+        <span class="term__k">For you</span>
+        <button type="button" class="tbtn" data-copy="cmd-start" aria-label="Copy the commands">copy</button>
+<pre class="term__body" id="cmd-start"><code>git clone https://github.com/FlopWise/late-activation &amp;&amp; cd late-activation
+uv sync --frozen --extra dev --python 3.11
+uv run --frozen python paper/make_tables.py
+git diff --exit-code paper/tables</code></pre>
+      </div>
+      <div class="term">
+        <span class="term__k">For your agent</span>
+        <button type="button" class="tbtn" data-copy="cmd-agent" aria-label="Copy the instruction">copy</button>
+<pre class="term__body" id="cmd-agent"><code>Regenerate Table 2 of github.com/FlopWise/late-activation from its results/ files. Follow docs/reproduce.md and report any difference from paper/tables/perceptual16_matched.tex.</code></pre>
+      </div>
+    </div>
+    <p class="note">The first two commands need <code>uv</code>. Training and the adapters need GPUs and are described in <a href="https://github.com/FlopWise/late-activation/blob/main/docs/reproduce.md">docs/reproduce.md</a>; what has been run is listed in <a href="https://github.com/FlopWise/late-activation/blob/main/docs/validation.md">docs/validation.md</a>.</p>
+  </div>
+</section>
+
+<section class="sec" id="results" aria-labelledby="results-h">
+  <div class="wrap">
+    <header class="sh">
+      <p class="eyebrow"><span>03</span>Results</p>
+      <h2 class="sh__h" id="results-h">At the reward of τ = 0.96, one pass matches the best two-pass schedule on CLIP diversity.</h2>
+      <p class="sh__lead">Sixteen sampling seeds for each of 64 held-out prompts. Each point is one sampling schedule: higher is more reward gain, further right is more CLIP diversity.</p>
+    </header>
+    <figure class="card">
+      <div class="chart" data-chart="matched" role="img" aria-label="Scatter of reward gain against CLIP diversity for the schedules in Table 2. Late activation at τ = 0.96 sits near AIG-u at two passes, and above the one-pass alternatives."></div>
+      <figcaption class="note">Evidence: <a class="ev" href="https://github.com/FlopWise/late-activation/blob/main/paper/tables/perceptual16_matched.tex">paper/tables/perceptual16_matched.tex</a></figcaption>
+    </figure>
+    <details class="disc"><summary>The full table</summary><div class="tbl" data-table="matched"></div></details>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="evidence" aria-labelledby="evidence-h">
+  <div class="wrap">
+    <header class="sh">
+      <p class="eyebrow"><span>04</span>Evidence</p>
+      <h2 class="sh__h" id="evidence-h">Every result on this page is read from a committed table.</h2>
+    </header>
+    <div class="bento">
+      <div class="card"><p class="cardlabel">Across rewards and methods</p>
+        <p>The share of the full-path gain kept, and the change in diversity and drift, for NFT, ART and Flow-GRPO at two thresholds.</p>
+        <a class="ev" href="https://github.com/FlopWise/late-activation/blob/main/paper/tables/across.tex">paper/tables/across.tex</a></div>
+      <div class="card"><p class="cardlabel">Attribution by noise level</p>
+        <p>Switching the adapter off by noise level shows where the diversity of NFT is lost.</p>
+        <a class="ev" href="https://github.com/FlopWise/late-activation/blob/main/paper/tables/attribution.tex">paper/tables/attribution.tex</a></div>
+      <div class="card"><p class="cardlabel">Training recipe</p>
+        <p>The reward tilt and the activation threshold, at small scale (300 rollouts).</p>
+        <a class="ev" href="https://github.com/FlopWise/late-activation/blob/main/paper/tables/recipe.tex">paper/tables/recipe.tex</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="release" aria-labelledby="release-h">
+  <div class="wrap">
+    <header class="sh">
+      <p class="eyebrow"><span>05</span>Release</p>
+      <h2 class="sh__h" id="release-h">The code and the tables are public; the adapters are not yet released.</h2>
+    </header>
+    <div class="bento">
+      <div class="card"><p class="cardlabel">Code</p>
+        <p>The framework, configs, toy experiments and table scripts. Apache-2.0.</p>
+        <a class="ev" href="https://github.com/FlopWise/late-activation">FlopWise/late-activation</a></div>
+      <div class="card"><p class="cardlabel">Adapters</p>
+        <p>Not released. They will be listed here with their configs once approved.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="cite" aria-labelledby="cite-h">
+  <div class="wrap">
+    <h2 class="sh__h" id="cite-h">Cite</h2>
+    <div class="term"><button type="button" class="tbtn" data-copy="bibtex" aria-label="Copy BibTeX">copy</button>
+<pre class="term__body" id="bibtex"><code></code></pre></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <a href="https://github.com/FlopWise/late-activation">GitHub</a> · <a href="https://github.com/FlopWise/late-activation/blob/main/LICENSE">Apache-2.0</a> ·
+  Data from commit <code data-v="commit"></code>
+</div></footer>
+</body>
+</html>
