@@ -1,0 +1,9 @@
+extends: sd3_pickscore_small_art_anti.yaml
+name: diffrl-sd3-pickscore-small-art-as
+algorithm:
+  options:
+    statewise:
+      mode: shared
+      smooth: 4.0
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_as

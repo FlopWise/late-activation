@@ -1,0 +1,15 @@
+extends: sd3_pickscore_small_art.yaml
+name: diffrl-sd3-pickscore-small-zo
+algorithm:
+  options:
+    statewise:
+      mode: zo
+      delta: 0.05
+      zo_step: 0.05
+      max_rms: 1.0
+      microbatch: 12
+      score_microbatch: 22
+    loss:
+      direction_normalization: none
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_zo

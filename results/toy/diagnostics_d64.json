@@ -1,0 +1,3739 @@
+{
+ "config": {
+  "out": "results/toy/diagnostics_d64.json",
+  "dim": 64,
+  "k": 24,
+  "prompts": 32,
+  "modes": 4,
+  "beta": 1.5,
+  "mode_scale": 2.0,
+  "coarse": 8,
+  "pop": 50000,
+  "mc": 2048,
+  "h1_traj": 512,
+  "rewards": [
+   "linear",
+   "sigmoid",
+   "quadratic"
+  ],
+  "seed": 0
+ },
+ "times": [
+  1.0,
+  0.9642857142857144,
+  0.9230769230769231,
+  0.8749999999999999,
+  0.818181818181818,
+  0.75,
+  0.6666666666666667,
+  0.5625,
+  0.4285714285714285,
+  0.24999999999999994,
+  0.15,
+  0.08
+ ],
+ "rows": [
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 23.999999999999996,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "art_K",
+   "cos_mean": 0.9362032517850122,
+   "cos_sem": 0.0020742965035134074,
+   "n": 768,
+   "mag_ratio_geomean": 1.0163563749119249
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "art_pop",
+   "cos_mean": 0.9999787972104287,
+   "cos_sem": 7.554683869873613e-07,
+   "n": 768,
+   "mag_ratio_geomean": 1.0006437052350343
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "kde_h1",
+   "cos_mean": 0.9362032517850123,
+   "cos_sem": 0.0020742965035134074,
+   "n": 768,
+   "mag_ratio_geomean": 0.974008192623928
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.9362032517850123,
+   "cos_sem": 0.0020742965035134074,
+   "n": 768,
+   "mag_ratio_geomean": 0.974008192623928
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.41526217191180353,
+   "cos_sem": 0.01645543295344812,
+   "n": 768,
+   "mag_ratio_geomean": 1.0291940525758392
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.9362032517850122,
+   "cos_sem": 0.0020742965035134074,
+   "n": 768,
+   "mag_ratio_geomean": 1.0163563749119249
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.9999787972104287,
+   "cos_sem": 7.554683869873613e-07,
+   "n": 768,
+   "mag_ratio_geomean": 1.0006437052350343
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.9362032517850122,
+   "cos_sem": 0.0020742965035134074,
+   "n": 768,
+   "mag_ratio_geomean": 1.0163563749119249
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 12.667786951990081,
+   "cos_sem": 0.26933213169457515,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "art_K",
+   "cos_mean": 0.9118916146390852,
+   "cos_sem": 0.00397289663122013,
+   "n": 768,
+   "mag_ratio_geomean": 1.1667769470239133
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "art_pop",
+   "cos_mean": 0.9693078842710147,
+   "cos_sem": 0.002496417148049517,
+   "n": 768,
+   "mag_ratio_geomean": 1.1487388048842662
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "kde_h1",
+   "cos_mean": 0.8923798913927318,
+   "cos_sem": 0.0043681404611727905,
+   "n": 768,
+   "mag_ratio_geomean": 0.986378581997207
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.9134612226273067,
+   "cos_sem": 0.00386236489615883,
+   "n": 768,
+   "mag_ratio_geomean": 1.1098117626738717
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.41422606778546617,
+   "cos_sem": 0.01528059242867862,
+   "n": 768,
+   "mag_ratio_geomean": 0.8873950009623194
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9928515923625695,
+   "cos_sem": 0.0004909856084673294,
+   "n": 768,
+   "mag_ratio_geomean": 0.9880301275382133
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.9057984344044984,
+   "cos_sem": 0.0038097811828744243,
+   "n": 768,
+   "mag_ratio_geomean": 1.0201326047966355
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.9658909506954535,
+   "cos_sem": 0.0024112156205683844,
+   "n": 768,
+   "mag_ratio_geomean": 1.002700160454957
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.910436396735513,
+   "cos_sem": 0.0037857290887224394,
+   "n": 768,
+   "mag_ratio_geomean": 1.074254314242517
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 2.6687083349775715,
+   "cos_sem": 0.10304349867712238,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "art_K",
+   "cos_mean": 0.8276561530693671,
+   "cos_sem": 0.006930095644173284,
+   "n": 768,
+   "mag_ratio_geomean": 1.8536172178825818
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "art_pop",
+   "cos_mean": 0.8838305298334402,
+   "cos_sem": 0.005575091931086756,
+   "n": 768,
+   "mag_ratio_geomean": 1.8249606602312265
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "kde_h1",
+   "cos_mean": 0.6442871004765343,
+   "cos_sem": 0.010510576307217828,
+   "n": 768,
+   "mag_ratio_geomean": 1.0375772686140343
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.8357393409193761,
+   "cos_sem": 0.006572568133852929,
+   "n": 768,
+   "mag_ratio_geomean": 1.708599385470742
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.3364199270572412,
+   "cos_sem": 0.013599830297238947,
+   "n": 768,
+   "mag_ratio_geomean": 0.9693093267721362
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9878099328948933,
+   "cos_sem": 0.0010850762864943596,
+   "n": 768,
+   "mag_ratio_geomean": 0.9811381636168016
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.7128349850226782,
+   "cos_sem": 0.010601530912995935,
+   "n": 768,
+   "mag_ratio_geomean": 1.2225506543221538
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.7728847970657101,
+   "cos_sem": 0.01069744478291048,
+   "n": 768,
+   "mag_ratio_geomean": 1.1920642951065048
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.8152108046983519,
+   "cos_sem": 0.006253325598850247,
+   "n": 768,
+   "mag_ratio_geomean": 1.3832840707747307
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.170011572879145,
+   "cos_sem": 0.015539489395634817,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "art_K",
+   "cos_mean": 0.7216465617090163,
+   "cos_sem": 0.008465964504891956,
+   "n": 768,
+   "mag_ratio_geomean": 3.572902332050649
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "art_pop",
+   "cos_mean": 0.783232907750193,
+   "cos_sem": 0.006714145179098497,
+   "n": 768,
+   "mag_ratio_geomean": 3.517665964653269
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "kde_h1",
+   "cos_mean": 0.290701199566151,
+   "cos_sem": 0.01171011422657407,
+   "n": 768,
+   "mag_ratio_geomean": 1.3442136639536342
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.7396075605595754,
+   "cos_sem": 0.00806045797493441,
+   "n": 768,
+   "mag_ratio_geomean": 3.0558663562613804
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.2038709179157654,
+   "cos_sem": 0.011860654548427055,
+   "n": 768,
+   "mag_ratio_geomean": 1.3409760000969324
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9781838351229565,
+   "cos_sem": 0.0016364993301435451,
+   "n": 768,
+   "mag_ratio_geomean": 0.9745285341710835
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.47581647848565717,
+   "cos_sem": 0.01555234910511439,
+   "n": 768,
+   "mag_ratio_geomean": 2.334102937624435
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.5305577864839188,
+   "cos_sem": 0.015978421564801414,
+   "n": 768,
+   "mag_ratio_geomean": 2.2601084881861495
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.6532084635768242,
+   "cos_sem": 0.0075807544637643805,
+   "n": 768,
+   "mag_ratio_geomean": 2.0907608691242663
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0156991003219422,
+   "cos_sem": 0.0021774084550629336,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "art_K",
+   "cos_mean": 0.6456637368969802,
+   "cos_sem": 0.007868634716381195,
+   "n": 768,
+   "mag_ratio_geomean": 6.63926261043061
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "art_pop",
+   "cos_mean": 0.7117999560047018,
+   "cos_sem": 0.005995814546442698,
+   "n": 768,
+   "mag_ratio_geomean": 6.53662091616774
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "kde_h1",
+   "cos_mean": 0.13288511405997747,
+   "cos_sem": 0.009934204746758737,
+   "n": 768,
+   "mag_ratio_geomean": 1.9560089981436284
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.6680683874556145,
+   "cos_sem": 0.007561190361071375,
+   "n": 768,
+   "mag_ratio_geomean": 4.876268652038721
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.12318487166830816,
+   "cos_sem": 0.009966509327700906,
+   "n": 768,
+   "mag_ratio_geomean": 1.9663104216275986
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9663424167523873,
+   "cos_sem": 0.001961544076635888,
+   "n": 768,
+   "mag_ratio_geomean": 0.9664171941227698
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.42985828772515,
+   "cos_sem": 0.014407934785910119,
+   "n": 768,
+   "mag_ratio_geomean": 4.338202295044899
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.49149927453478565,
+   "cos_sem": 0.014636116953762175,
+   "n": 768,
+   "mag_ratio_geomean": 4.168796979925663
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.475431467451871,
+   "cos_sem": 0.0066710151245402876,
+   "n": 768,
+   "mag_ratio_geomean": 3.0726571095895703
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0010030577909663,
+   "cos_sem": 0.00020635499555141372,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "art_K",
+   "cos_mean": 0.6019998960638525,
+   "cos_sem": 0.007218681772032108,
+   "n": 768,
+   "mag_ratio_geomean": 11.154603280112847
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "art_pop",
+   "cos_mean": 0.665858532789311,
+   "cos_sem": 0.0054956194172486655,
+   "n": 768,
+   "mag_ratio_geomean": 10.982155307095153
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "kde_h1",
+   "cos_mean": 0.07905780144808479,
+   "cos_sem": 0.00764827708202589,
+   "n": 768,
+   "mag_ratio_geomean": 2.7208443309993986
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.5949989742629365,
+   "cos_sem": 0.008426190178277108,
+   "n": 768,
+   "mag_ratio_geomean": 6.373950164153838
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.07867415952393984,
+   "cos_sem": 0.007649425632682604,
+   "n": 768,
+   "mag_ratio_geomean": 2.7221418238204307
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9546795596360417,
+   "cos_sem": 0.0018070626874619937,
+   "n": 768,
+   "mag_ratio_geomean": 0.9497003853393144
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.44452298122785994,
+   "cos_sem": 0.008728082266663497,
+   "n": 768,
+   "mag_ratio_geomean": 6.192451408194006
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.4982000947078742,
+   "cos_sem": 0.008689019444956432,
+   "n": 768,
+   "mag_ratio_geomean": 5.892973201346114
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.34235495267685084,
+   "cos_sem": 0.004956580240646221,
+   "n": 768,
+   "mag_ratio_geomean": 4.107823220647131
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0000240176913464,
+   "cos_sem": 7.019164538572354e-06,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "art_K",
+   "cos_mean": 0.5614642614081816,
+   "cos_sem": 0.006249062533557172,
+   "n": 768,
+   "mag_ratio_geomean": 17.970732975233233
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "art_pop",
+   "cos_mean": 0.6185883258276642,
+   "cos_sem": 0.00511319666576119,
+   "n": 768,
+   "mag_ratio_geomean": 17.692908977606496
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "kde_h1",
+   "cos_mean": 0.058694181138440236,
+   "cos_sem": 0.005838283889269138,
+   "n": 768,
+   "mag_ratio_geomean": 3.5826231933253347
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.4737551321555989,
+   "cos_sem": 0.010916850564757651,
+   "n": 768,
+   "mag_ratio_geomean": 7.576819747558643
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.058688332082323984,
+   "cos_sem": 0.005838332452751215,
+   "n": 768,
+   "mag_ratio_geomean": 3.582667041300261
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.935915153688919,
+   "cos_sem": 0.001868116315337637,
+   "n": 768,
+   "mag_ratio_geomean": 0.9252875871869751
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.3952254499482053,
+   "cos_sem": 0.004269957953199321,
+   "n": 768,
+   "mag_ratio_geomean": 8.047930811604125
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.44351450587891145,
+   "cos_sem": 0.004130855372781792,
+   "n": 768,
+   "mag_ratio_geomean": 7.569627731431915
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.2558675044895179,
+   "cos_sem": 0.0031488852728730732,
+   "n": 768,
+   "mag_ratio_geomean": 5.18325083543261
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0000000520745793,
+   "cos_sem": 2.2959051199483327e-08,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "art_K",
+   "cos_mean": 0.5016192064555415,
+   "cos_sem": 0.005595492535741771,
+   "n": 768,
+   "mag_ratio_geomean": 30.057422672137115
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "art_pop",
+   "cos_mean": 0.5496484161163953,
+   "cos_sem": 0.00506215189877331,
+   "n": 768,
+   "mag_ratio_geomean": 29.59274082879561
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "kde_h1",
+   "cos_mean": 0.044655933145090754,
+   "cos_sem": 0.004703182564287543,
+   "n": 768,
+   "mag_ratio_geomean": 4.644362988638151
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.32485704036104085,
+   "cos_sem": 0.011166892001532676,
+   "n": 768,
+   "mag_ratio_geomean": 8.254024372180433
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.044655927247291345,
+   "cos_sem": 0.004703182638466685,
+   "n": 768,
+   "mag_ratio_geomean": 4.6443631368183675
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9035532897010775,
+   "cos_sem": 0.002040489441793821,
+   "n": 768,
+   "mag_ratio_geomean": 0.8845977206177875
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.3114724072465523,
+   "cos_sem": 0.0033655088484803573,
+   "n": 768,
+   "mag_ratio_geomean": 10.578438971721795
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.3546235136481229,
+   "cos_sem": 0.003258135898286402,
+   "n": 768,
+   "mag_ratio_geomean": 9.874809696319268
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.19578543396525672,
+   "cos_sem": 0.0027967649725934127,
+   "n": 768,
+   "mag_ratio_geomean": 6.3848980917169404
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.000000000000034,
+   "cos_sem": 2.607755653557369e-14,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "art_K",
+   "cos_mean": 0.4182913042629705,
+   "cos_sem": 0.005060527157736048,
+   "n": 768,
+   "mag_ratio_geomean": 59.031859621257624
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "art_pop",
+   "cos_mean": 0.4560713069661289,
+   "cos_sem": 0.004898984880741156,
+   "n": 768,
+   "mag_ratio_geomean": 58.1192386808697
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "kde_h1",
+   "cos_mean": 0.033521737100563755,
+   "cos_sem": 0.003912709480359,
+   "n": 768,
+   "mag_ratio_geomean": 6.221431186234439
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.17998935321906176,
+   "cos_sem": 0.007788721539290752,
+   "n": 768,
+   "mag_ratio_geomean": 7.8709450398364105
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.033521737100564684,
+   "cos_sem": 0.003912709480358963,
+   "n": 768,
+   "mag_ratio_geomean": 6.221431186234594
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.8431432442988732,
+   "cos_sem": 0.0025598932485395008,
+   "n": 768,
+   "mag_ratio_geomean": 0.8162915373814139
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.22356122049864888,
+   "cos_sem": 0.003197607092229007,
+   "n": 768,
+   "mag_ratio_geomean": 14.86142977788059
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.2572254153349422,
+   "cos_sem": 0.0033251550261283046,
+   "n": 768,
+   "mag_ratio_geomean": 13.775742091201918
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.14627484088438766,
+   "cos_sem": 0.003132798472873925,
+   "n": 768,
+   "mag_ratio_geomean": 7.813404692363601
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "art_K",
+   "cos_mean": 0.3046948880894342,
+   "cos_sem": 0.003976673273445909,
+   "n": 768,
+   "mag_ratio_geomean": 182.17567382784273
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "art_pop",
+   "cos_mean": 0.3313593132123247,
+   "cos_sem": 0.004008725770617045,
+   "n": 768,
+   "mag_ratio_geomean": 179.35927373759876
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "kde_h1",
+   "cos_mean": 0.02489985608618435,
+   "cos_sem": 0.003727029673091226,
+   "n": 768,
+   "mag_ratio_geomean": 8.504412673171151
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.0315065337836673,
+   "cos_sem": 0.003768204815527306,
+   "n": 768,
+   "mag_ratio_geomean": 8.464169049337938
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.02489985608618435,
+   "cos_sem": 0.003727029673091226,
+   "n": 768,
+   "mag_ratio_geomean": 8.504412673171151
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.7257533634984817,
+   "cos_sem": 0.0028124316221354406,
+   "n": 768,
+   "mag_ratio_geomean": 0.7006571351739516
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.13510570328380395,
+   "cos_sem": 0.003700833255382411,
+   "n": 768,
+   "mag_ratio_geomean": 22.746912127312008
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.15335961049200358,
+   "cos_sem": 0.003628688738939382,
+   "n": 768,
+   "mag_ratio_geomean": 20.98098759219836
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.1083859998548901,
+   "cos_sem": 0.0035665951438541886,
+   "n": 768,
+   "mag_ratio_geomean": 8.801567489008074
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "art_K",
+   "cos_mean": 0.24862408485353124,
+   "cos_sem": 0.0033034356713507176,
+   "n": 768,
+   "mag_ratio_geomean": 501.96912910539226
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "art_pop",
+   "cos_mean": 0.270180050103421,
+   "cos_sem": 0.0033602487793521047,
+   "n": 768,
+   "mag_ratio_geomean": 494.208785087958
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "kde_h1",
+   "cos_mean": 0.021339794095791703,
+   "cos_sem": 0.004092761244370886,
+   "n": 768,
+   "mag_ratio_geomean": 9.384513495415822
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.02134102281174285,
+   "cos_sem": 0.0040927286012669515,
+   "n": 768,
+   "mag_ratio_geomean": 9.384441119239627
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.021339794095791703,
+   "cos_sem": 0.004092761244370886,
+   "n": 768,
+   "mag_ratio_geomean": 9.384513495415822
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.6534253645095088,
+   "cos_sem": 0.002806726883150081,
+   "n": 768,
+   "mag_ratio_geomean": 0.6328117619066115
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.10558518475261737,
+   "cos_sem": 0.003919063030046267,
+   "n": 768,
+   "mag_ratio_geomean": 27.424941901280558
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.11706597683732646,
+   "cos_sem": 0.0036986974176541495,
+   "n": 768,
+   "mag_ratio_geomean": 25.293212272547823
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.09786472023298858,
+   "cos_sem": 0.0037825015119984937,
+   "n": 768,
+   "mag_ratio_geomean": 8.555085913197054
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "art_K",
+   "cos_mean": 0.2220159905546938,
+   "cos_sem": 0.002999877758336513,
+   "n": 768,
+   "mag_ratio_geomean": 1804.3219390994204
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "art_pop",
+   "cos_mean": 0.24098506011720025,
+   "cos_sem": 0.0030466550010909087,
+   "n": 768,
+   "mag_ratio_geomean": 1776.4274767635143
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "kde_h1",
+   "cos_mean": 0.0196613046594632,
+   "cos_sem": 0.004404495627716052,
+   "n": 768,
+   "mag_ratio_geomean": 9.46474648813801
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.0196613046594632,
+   "cos_sem": 0.004404495627716052,
+   "n": 768,
+   "mag_ratio_geomean": 9.46474648813801
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.0196613046594632,
+   "cos_sem": 0.004404495627716052,
+   "n": 768,
+   "mag_ratio_geomean": 9.46474648813801
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.6161767978369607,
+   "cos_sem": 0.0028200283608477996,
+   "n": 768,
+   "mag_ratio_geomean": 0.5974247873889124
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.09517651868717915,
+   "cos_sem": 0.00409235539316714,
+   "n": 768,
+   "mag_ratio_geomean": 29.784951945734274
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.10381502731440173,
+   "cos_sem": 0.003805539741564332,
+   "n": 768,
+   "mag_ratio_geomean": 27.476053780359177
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.09440125779849816,
+   "cos_sem": 0.003920380091703192,
+   "n": 768,
+   "mag_ratio_geomean": 8.21064416717676
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.008045007941913,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8599911315633391,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.1370554872986227,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.9642857142857144,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8511648721220092,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.44307449117805997,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.9230769230769231,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8379107491294502,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.7106208427975929,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.8749999999999999,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.852894422720526,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.8623561282089816,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.818181818181818,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8922172097999898,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9295780395588964,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.75,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.9068052486702032,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9607875473297467,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.6666666666666667,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8625277992453478,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9794611569773564,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.5625,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.7455175066941759,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9913548360996675,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.4285714285714285,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.5495061726443562,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9979602781387359,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.24999999999999994,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.2907427666783392,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9993935721460345,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.15,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.1878751735919908,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9998491084947927,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 0.08,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.14633066689871768,
+   "n": 32
+  },
+  {
+   "reward": "linear",
+   "t": 1.0,
+   "estimator": "_coarse_energy_G",
+   "cos_mean": 0.8598544940563781,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 23.999999999999996,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "art_K",
+   "cos_mean": 0.9519621599187347,
+   "cos_sem": 0.0019365636750129328,
+   "n": 768,
+   "mag_ratio_geomean": 1.080849744948255
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "art_pop",
+   "cos_mean": 0.9991952362150002,
+   "cos_sem": 3.955224524536955e-05,
+   "n": 768,
+   "mag_ratio_geomean": 1.0029518738749439
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "kde_h1",
+   "cos_mean": 0.9519621599187347,
+   "cos_sem": 0.001936563675012932,
+   "n": 768,
+   "mag_ratio_geomean": 1.0358143389087444
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.9519621599187347,
+   "cos_sem": 0.001936563675012932,
+   "n": 768,
+   "mag_ratio_geomean": 1.0358143389087444
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.45718109249824335,
+   "cos_sem": 0.014427078688366426,
+   "n": 768,
+   "mag_ratio_geomean": 1.3374764399087957
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.9519621599187347,
+   "cos_sem": 0.0019365636750129328,
+   "n": 768,
+   "mag_ratio_geomean": 1.080849744948255
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.9991952362150002,
+   "cos_sem": 3.955224524536955e-05,
+   "n": 768,
+   "mag_ratio_geomean": 1.0029518738749439
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.9519621599187347,
+   "cos_sem": 0.0019365636750129328,
+   "n": 768,
+   "mag_ratio_geomean": 1.080849744948255
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 12.944907021421349,
+   "cos_sem": 0.27714572940610854,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "art_K",
+   "cos_mean": 0.9337266274645185,
+   "cos_sem": 0.002948180386402254,
+   "n": 768,
+   "mag_ratio_geomean": 1.227745659910438
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "art_pop",
+   "cos_mean": 0.9696452864606112,
+   "cos_sem": 0.0019453156058889516,
+   "n": 768,
+   "mag_ratio_geomean": 1.139260860266895
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "kde_h1",
+   "cos_mean": 0.9110873363311511,
+   "cos_sem": 0.003945429848801598,
+   "n": 768,
+   "mag_ratio_geomean": 1.052070819872126
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.9353351826076027,
+   "cos_sem": 0.002856743190098428,
+   "n": 768,
+   "mag_ratio_geomean": 1.1689238403208626
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.4446882526191105,
+   "cos_sem": 0.014015395412161444,
+   "n": 768,
+   "mag_ratio_geomean": 1.1652083866381653
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9800436566334255,
+   "cos_sem": 0.0012603886912223936,
+   "n": 768,
+   "mag_ratio_geomean": 1.0648017207172988
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.9266135318427701,
+   "cos_sem": 0.003019809293934959,
+   "n": 768,
+   "mag_ratio_geomean": 1.09881888311272
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.9666831438447225,
+   "cos_sem": 0.0019653545448060795,
+   "n": 768,
+   "mag_ratio_geomean": 1.0127604866958082
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.9315843723533549,
+   "cos_sem": 0.002868777821540562,
+   "n": 768,
+   "mag_ratio_geomean": 1.154513344137026
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 2.78827714202822,
+   "cos_sem": 0.12706224377079275,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "art_K",
+   "cos_mean": 0.8668555712356696,
+   "cos_sem": 0.005200367204131526,
+   "n": 768,
+   "mag_ratio_geomean": 1.9088018328972887
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "art_pop",
+   "cos_mean": 0.8897708003269839,
+   "cos_sem": 0.004837026917016415,
+   "n": 768,
+   "mag_ratio_geomean": 1.7712326658798583
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "kde_h1",
+   "cos_mean": 0.6355471270360628,
+   "cos_sem": 0.010638013550660411,
+   "n": 768,
+   "mag_ratio_geomean": 1.2058465164894863
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.8741425444564328,
+   "cos_sem": 0.0048847845913495775,
+   "n": 768,
+   "mag_ratio_geomean": 1.771057414096628
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.3609033588828738,
+   "cos_sem": 0.013356232561281337,
+   "n": 768,
+   "mag_ratio_geomean": 1.285513255073917
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9711979889836577,
+   "cos_sem": 0.002466003931663856,
+   "n": 768,
+   "mag_ratio_geomean": 1.0654054298478266
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.7729925997405505,
+   "cos_sem": 0.008516031337195898,
+   "n": 768,
+   "mag_ratio_geomean": 1.337170867157339
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.8020924307559326,
+   "cos_sem": 0.008784497781027419,
+   "n": 768,
+   "mag_ratio_geomean": 1.2178479659388564
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.8516236242571319,
+   "cos_sem": 0.0048226880072091685,
+   "n": 768,
+   "mag_ratio_geomean": 1.5127335923610594
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.1937397822734968,
+   "cos_sem": 0.02279734562179454,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "art_K",
+   "cos_mean": 0.7834327577395873,
+   "cos_sem": 0.007021218143310893,
+   "n": 768,
+   "mag_ratio_geomean": 3.9495329815392264
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "art_pop",
+   "cos_mean": 0.7964204161436889,
+   "cos_sem": 0.006375129174953619,
+   "n": 768,
+   "mag_ratio_geomean": 3.664886376001597
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "kde_h1",
+   "cos_mean": 0.2960229897680509,
+   "cos_sem": 0.01136629004188701,
+   "n": 768,
+   "mag_ratio_geomean": 1.87490618183596
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.7973940494023918,
+   "cos_sem": 0.0066567184752877795,
+   "n": 768,
+   "mag_ratio_geomean": 3.4476805530854433
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.22690370447110372,
+   "cos_sem": 0.011511958173699712,
+   "n": 768,
+   "mag_ratio_geomean": 1.9202190694795347
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9491729548506758,
+   "cos_sem": 0.0033271650415672245,
+   "n": 768,
+   "mag_ratio_geomean": 1.119650421716973
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.5342947857053408,
+   "cos_sem": 0.01475700566309156,
+   "n": 768,
+   "mag_ratio_geomean": 2.634090238724879
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.5510514771304911,
+   "cos_sem": 0.015173353271236926,
+   "n": 768,
+   "mag_ratio_geomean": 2.4036713102976246
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.7181613449448202,
+   "cos_sem": 0.006572744981245827,
+   "n": 768,
+   "mag_ratio_geomean": 2.4885160561620174
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.018723522917442,
+   "cos_sem": 0.003188512963141034,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "art_K",
+   "cos_mean": 0.688897695412083,
+   "cos_sem": 0.008202907508602945,
+   "n": 768,
+   "mag_ratio_geomean": 8.258133453599983
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "art_pop",
+   "cos_mean": 0.6961762407875662,
+   "cos_sem": 0.0076051218054373594,
+   "n": 768,
+   "mag_ratio_geomean": 7.662961906323049
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "kde_h1",
+   "cos_mean": 0.14081605572522216,
+   "cos_sem": 0.00980102966415669,
+   "n": 768,
+   "mag_ratio_geomean": 3.163958136198507
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.6976740821151294,
+   "cos_sem": 0.008050614996983207,
+   "n": 768,
+   "mag_ratio_geomean": 6.347792322366744
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.12950559497510875,
+   "cos_sem": 0.009982076823311906,
+   "n": 768,
+   "mag_ratio_geomean": 3.1733590084613965
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9254178481839427,
+   "cos_sem": 0.0034465931249752857,
+   "n": 768,
+   "mag_ratio_geomean": 1.1930872967154609
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.45793580686987295,
+   "cos_sem": 0.013801355357761533,
+   "n": 768,
+   "mag_ratio_geomean": 5.5187717430661145
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.477317580947612,
+   "cos_sem": 0.01437747117076883,
+   "n": 768,
+   "mag_ratio_geomean": 5.035586804290258
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.5200182275081725,
+   "cos_sem": 0.007036859665624514,
+   "n": 768,
+   "mag_ratio_geomean": 4.078220989574376
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.001195569081884,
+   "cos_sem": 0.0002776310421914165,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "art_K",
+   "cos_mean": 0.6355639660133502,
+   "cos_sem": 0.007695248273730187,
+   "n": 768,
+   "mag_ratio_geomean": 14.847041813234721
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "art_pop",
+   "cos_mean": 0.6427725422858104,
+   "cos_sem": 0.007166196381135539,
+   "n": 768,
+   "mag_ratio_geomean": 13.777001361827864
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "kde_h1",
+   "cos_mean": 0.0930588660071273,
+   "cos_sem": 0.0076555534408755364,
+   "n": 768,
+   "mag_ratio_geomean": 4.71333721932731
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.5977592439106333,
+   "cos_sem": 0.009372766023097166,
+   "n": 768,
+   "mag_ratio_geomean": 9.199753668300513
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.0914163146142587,
+   "cos_sem": 0.007681091862950169,
+   "n": 768,
+   "mag_ratio_geomean": 4.715251947685438
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.8997153757984414,
+   "cos_sem": 0.0035736539278276103,
+   "n": 768,
+   "mag_ratio_geomean": 1.2523792818967379
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.42157407761905913,
+   "cos_sem": 0.008948657003663539,
+   "n": 768,
+   "mag_ratio_geomean": 8.633345466367611
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.4498398298653301,
+   "cos_sem": 0.00957661367721781,
+   "n": 768,
+   "mag_ratio_geomean": 7.8124631918727685
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.36069640997527297,
+   "cos_sem": 0.005411006040313465,
+   "n": 768,
+   "mag_ratio_geomean": 5.743399561951464
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0000307587594746,
+   "cos_sem": 1.1141227710244116e-05,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "art_K",
+   "cos_mean": 0.5900078829646233,
+   "cos_sem": 0.006993365833759275,
+   "n": 768,
+   "mag_ratio_geomean": 25.046431899841995
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "art_pop",
+   "cos_mean": 0.601793405543453,
+   "cos_sem": 0.0064388499512858625,
+   "n": 768,
+   "mag_ratio_geomean": 23.241311685770274
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "kde_h1",
+   "cos_mean": 0.06730665289478402,
+   "cos_sem": 0.005726066788107596,
+   "n": 768,
+   "mag_ratio_geomean": 6.499214967586422
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.46129967096435304,
+   "cos_sem": 0.011481841014808017,
+   "n": 768,
+   "mag_ratio_geomean": 11.448106472848703
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.06728484983505664,
+   "cos_sem": 0.005726820280946477,
+   "n": 768,
+   "mag_ratio_geomean": 6.499343051338755
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.8591163774259697,
+   "cos_sem": 0.003883445844457686,
+   "n": 768,
+   "mag_ratio_geomean": 1.2921432031966282
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.3637123813603327,
+   "cos_sem": 0.005023336750328861,
+   "n": 768,
+   "mag_ratio_geomean": 11.945217028509255
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.39611310901957736,
+   "cos_sem": 0.0052897603053167,
+   "n": 768,
+   "mag_ratio_geomean": 10.653257079383103
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.25893769926492366,
+   "cos_sem": 0.0038194446529331194,
+   "n": 768,
+   "mag_ratio_geomean": 7.4891989379035016
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0000001041462812,
+   "cos_sem": 6.271503169579083e-08,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "art_K",
+   "cos_mean": 0.5317128102747737,
+   "cos_sem": 0.005938763973775416,
+   "n": 768,
+   "mag_ratio_geomean": 44.328200349900264
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "art_pop",
+   "cos_mean": 0.547500722625926,
+   "cos_sem": 0.0054856293578526725,
+   "n": 768,
+   "mag_ratio_geomean": 41.13342470980075
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "kde_h1",
+   "cos_mean": 0.04830438001406468,
+   "cos_sem": 0.004393895144708156,
+   "n": 768,
+   "mag_ratio_geomean": 8.924450314139548
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.2957412552166317,
+   "cos_sem": 0.012142831908698267,
+   "n": 768,
+   "mag_ratio_geomean": 13.746290333899466
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.04830436091376005,
+   "cos_sem": 0.004393895492415764,
+   "n": 768,
+   "mag_ratio_geomean": 8.924450917898254
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.800893974764489,
+   "cos_sem": 0.004161035054384814,
+   "n": 768,
+   "mag_ratio_geomean": 1.3328783385000722
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.2843953507822145,
+   "cos_sem": 0.003350451867604026,
+   "n": 768,
+   "mag_ratio_geomean": 16.455594116998626
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.3150301927108952,
+   "cos_sem": 0.003924861847848117,
+   "n": 768,
+   "mag_ratio_geomean": 14.551559257154683
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.19077559127513818,
+   "cos_sem": 0.00298816971024785,
+   "n": 768,
+   "mag_ratio_geomean": 9.725776544438366
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0000000000002913,
+   "cos_sem": 2.014946386370654e-13,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "art_K",
+   "cos_mean": 0.4435718079196449,
+   "cos_sem": 0.004788322289478888,
+   "n": 768,
+   "mag_ratio_geomean": 91.86429647768374
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "art_pop",
+   "cos_mean": 0.4598621351071132,
+   "cos_sem": 0.004485812787310914,
+   "n": 768,
+   "mag_ratio_geomean": 85.24354909192971
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "kde_h1",
+   "cos_mean": 0.0347242588430342,
+   "cos_sem": 0.0037757689055481114,
+   "n": 768,
+   "mag_ratio_geomean": 12.629471030601502
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.1525046285715311,
+   "cos_sem": 0.008139200940775044,
+   "n": 768,
+   "mag_ratio_geomean": 14.325825936230364
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.03472425884296451,
+   "cos_sem": 0.0037757689055492537,
+   "n": 768,
+   "mag_ratio_geomean": 12.629471030604767
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.7008495690165866,
+   "cos_sem": 0.004692995376738491,
+   "n": 768,
+   "mag_ratio_geomean": 1.363383635753546
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.20451393447902114,
+   "cos_sem": 0.003352535996461003,
+   "n": 768,
+   "mag_ratio_geomean": 24.186010745928446
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.22966503542697667,
+   "cos_sem": 0.003942158689231913,
+   "n": 768,
+   "mag_ratio_geomean": 21.216188584333555
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.1433909211782027,
+   "cos_sem": 0.0030262825141946998,
+   "n": 768,
+   "mag_ratio_geomean": 12.678597782043422
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "art_K",
+   "cos_mean": 0.32136371865237723,
+   "cos_sem": 0.003255033239703953,
+   "n": 768,
+   "mag_ratio_geomean": 293.06737826707393
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "art_pop",
+   "cos_mean": 0.33465761669606,
+   "cos_sem": 0.003132552186449155,
+   "n": 768,
+   "mag_ratio_geomean": 271.9457330478905
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "kde_h1",
+   "cos_mean": 0.023015362970798047,
+   "cos_sem": 0.0039039237636981413,
+   "n": 768,
+   "mag_ratio_geomean": 17.88990867061773
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.02762043618189694,
+   "cos_sem": 0.003996379766450057,
+   "n": 768,
+   "mag_ratio_geomean": 17.848107894900483
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.023015362970798047,
+   "cos_sem": 0.0039039237636981413,
+   "n": 768,
+   "mag_ratio_geomean": 17.88990867061773
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.5425707262070079,
+   "cos_sem": 0.00525204211937072,
+   "n": 768,
+   "mag_ratio_geomean": 1.319053974580854
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.14275206855978537,
+   "cos_sem": 0.003993266930731581,
+   "n": 768,
+   "mag_ratio_geomean": 38.30782913898351
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.16259378042736908,
+   "cos_sem": 0.004154238106344711,
+   "n": 768,
+   "mag_ratio_geomean": 33.25159861805656
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.12673584096952026,
+   "cos_sem": 0.0037650885031650684,
+   "n": 768,
+   "mag_ratio_geomean": 15.11217814841202
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "art_K",
+   "cos_mean": 0.2636335457438333,
+   "cos_sem": 0.00245616951692128,
+   "n": 768,
+   "mag_ratio_geomean": 816.6896568875432
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "art_pop",
+   "cos_mean": 0.2749223663345489,
+   "cos_sem": 0.0024464299048707074,
+   "n": 768,
+   "mag_ratio_geomean": 757.8300550821335
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "kde_h1",
+   "cos_mean": 0.01893915293264058,
+   "cos_sem": 0.004237159316712249,
+   "n": 768,
+   "mag_ratio_geomean": 20.014699209436003
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.018942672956069606,
+   "cos_sem": 0.004237156619743125,
+   "n": 768,
+   "mag_ratio_geomean": 20.01442295442468
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.01893915293264058,
+   "cos_sem": 0.004237159316712249,
+   "n": 768,
+   "mag_ratio_geomean": 20.014699209436003
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.46800902906842984,
+   "cos_sem": 0.005171581861478721,
+   "n": 768,
+   "mag_ratio_geomean": 1.2612331337523601
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.13379929470235596,
+   "cos_sem": 0.00447374546095755,
+   "n": 768,
+   "mag_ratio_geomean": 46.94644818997628
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.15064506443630682,
+   "cos_sem": 0.0044721445311844315,
+   "n": 768,
+   "mag_ratio_geomean": 40.64058602473744
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.12881049406674203,
+   "cos_sem": 0.004152205253776296,
+   "n": 768,
+   "mag_ratio_geomean": 15.047730254091528
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "art_K",
+   "cos_mean": 0.23661869742638966,
+   "cos_sem": 0.0021582272085147857,
+   "n": 768,
+   "mag_ratio_geomean": 2942.7005989561485
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "art_pop",
+   "cos_mean": 0.24637267637047308,
+   "cos_sem": 0.002179951471089173,
+   "n": 768,
+   "mag_ratio_geomean": 2730.6173626541226
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "kde_h1",
+   "cos_mean": 0.015356804929450024,
+   "cos_sem": 0.004504636763210145,
+   "n": 768,
+   "mag_ratio_geomean": 20.269992019120227
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.015356804929450072,
+   "cos_sem": 0.004504636763210145,
+   "n": 768,
+   "mag_ratio_geomean": 20.269992019120217
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.015356804929450024,
+   "cos_sem": 0.004504636763210145,
+   "n": 768,
+   "mag_ratio_geomean": 20.269992019120227
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.43274068428659135,
+   "cos_sem": 0.005114184232417907,
+   "n": 768,
+   "mag_ratio_geomean": 1.2204948823928734
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.13162698231415043,
+   "cos_sem": 0.004737696266613421,
+   "n": 768,
+   "mag_ratio_geomean": 51.298827207019215
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.14763717069011303,
+   "cos_sem": 0.004687050177876688,
+   "n": 768,
+   "mag_ratio_geomean": 44.39482624927051
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.1290526169445785,
+   "cos_sem": 0.0043331394879592335,
+   "n": 768,
+   "mag_ratio_geomean": 14.55817117722665
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.009688581615301832,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8289837356373532,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.12274115905244595,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9642857142857144,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.824304081834978,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.40883362215349905,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.9230769230769231,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8189610963224132,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.680710453506025,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.8749999999999999,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8375500699842244,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.8493988650888512,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.818181818181818,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.881039618709348,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9275808856761087,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.75,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.9061517459699067,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9609073921565854,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.6666666666666667,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8723036454060911,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9793766870932739,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.5625,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.7637836228830167,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9911758203351662,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.4285714285714285,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.5606995112187346,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9978574496104311,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.24999999999999994,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.28295829444743953,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9993495674818886,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.15,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.17897595428547103,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9998360254691749,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 0.08,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.13910378410976176,
+   "n": 32
+  },
+  {
+   "reward": "sigmoid",
+   "t": 1.0,
+   "estimator": "_coarse_energy_G",
+   "cos_mean": 0.829086133954713,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 23.999999999999996,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "art_K",
+   "cos_mean": 0.9602715785758825,
+   "cos_sem": 0.002036988926797518,
+   "n": 768,
+   "mag_ratio_geomean": 1.0008506312406162
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "art_pop",
+   "cos_mean": 0.9995039096339832,
+   "cos_sem": 3.45514256356132e-05,
+   "n": 768,
+   "mag_ratio_geomean": 0.9997591500435223
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "kde_h1",
+   "cos_mean": 0.9602715785758825,
+   "cos_sem": 0.002036988926797517,
+   "n": 768,
+   "mag_ratio_geomean": 0.9591485216055906
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.9602715785758825,
+   "cos_sem": 0.002036988926797517,
+   "n": 768,
+   "mag_ratio_geomean": 0.9591485216055906
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.47206327608447635,
+   "cos_sem": 0.016056984178753217,
+   "n": 768,
+   "mag_ratio_geomean": 0.7965522161947697
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.9602715785758825,
+   "cos_sem": 0.002036988926797518,
+   "n": 768,
+   "mag_ratio_geomean": 1.0008506312406162
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.9995039096339832,
+   "cos_sem": 3.45514256356132e-05,
+   "n": 768,
+   "mag_ratio_geomean": 0.9997591500435223
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.9602715785758825,
+   "cos_sem": 0.002036988926797518,
+   "n": 768,
+   "mag_ratio_geomean": 1.0008506312406162
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 12.908593896833892,
+   "cos_sem": 0.268448491643311,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "art_K",
+   "cos_mean": 0.9174232843760697,
+   "cos_sem": 0.006862459410876294,
+   "n": 768,
+   "mag_ratio_geomean": 1.2228111570360554
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "art_pop",
+   "cos_mean": 0.9467778319123449,
+   "cos_sem": 0.006171113421135621,
+   "n": 768,
+   "mag_ratio_geomean": 1.2214776160022178
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "kde_h1",
+   "cos_mean": 0.9215565106556891,
+   "cos_sem": 0.00463243563189985,
+   "n": 768,
+   "mag_ratio_geomean": 0.9508693844605391
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.9187046188099647,
+   "cos_sem": 0.006771485595231387,
+   "n": 768,
+   "mag_ratio_geomean": 1.1609942671088342
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.428745951016055,
+   "cos_sem": 0.014939247526425009,
+   "n": 768,
+   "mag_ratio_geomean": 0.7376558418309368
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.9518956956774701,
+   "cos_sem": 0.005488138201756844,
+   "n": 768,
+   "mag_ratio_geomean": 1.0169204958593445
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.9121185639556845,
+   "cos_sem": 0.006555907008109624,
+   "n": 768,
+   "mag_ratio_geomean": 1.0414173598444543
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.9449733080365187,
+   "cos_sem": 0.005908302246671997,
+   "n": 768,
+   "mag_ratio_geomean": 1.036358105551643
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.9149680145556988,
+   "cos_sem": 0.006651459766437312,
+   "n": 768,
+   "mag_ratio_geomean": 1.1032096051341425
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 2.7918278648367556,
+   "cos_sem": 0.12443992000220419,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "art_K",
+   "cos_mean": 0.7794897261984932,
+   "cos_sem": 0.013263317948912787,
+   "n": 768,
+   "mag_ratio_geomean": 2.021433756021213
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "art_pop",
+   "cos_mean": 0.7988670129325132,
+   "cos_sem": 0.012849860294273551,
+   "n": 768,
+   "mag_ratio_geomean": 2.0192292742863778
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "kde_h1",
+   "cos_mean": 0.6398304288143265,
+   "cos_sem": 0.012480113717261031,
+   "n": 768,
+   "mag_ratio_geomean": 0.9343052220617941
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.7866825357286246,
+   "cos_sem": 0.012882260465993675,
+   "n": 768,
+   "mag_ratio_geomean": 1.8494498158799817
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.2776756891508703,
+   "cos_sem": 0.015668256981669865,
+   "n": 768,
+   "mag_ratio_geomean": 0.8580676523912554
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.8950353021892253,
+   "cos_sem": 0.009507388526705636,
+   "n": 768,
+   "mag_ratio_geomean": 0.9877303580747664
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.6331925445065876,
+   "cos_sem": 0.014739329777953428,
+   "n": 768,
+   "mag_ratio_geomean": 1.1964753972041278
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.6583455702718107,
+   "cos_sem": 0.014812256805807736,
+   "n": 768,
+   "mag_ratio_geomean": 1.1697684627255347
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.7629734683994386,
+   "cos_sem": 0.011664841502127937,
+   "n": 768,
+   "mag_ratio_geomean": 1.4044048956107968
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.1873445712109678,
+   "cos_sem": 0.021453046793568905,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "art_K",
+   "cos_mean": 0.6286307882499204,
+   "cos_sem": 0.01733180577522563,
+   "n": 768,
+   "mag_ratio_geomean": 4.040300129370241
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "art_pop",
+   "cos_mean": 0.6417520998475623,
+   "cos_sem": 0.01713400104300003,
+   "n": 768,
+   "mag_ratio_geomean": 4.035893965768828
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "kde_h1",
+   "cos_mean": 0.2206037547787528,
+   "cos_sem": 0.014195581893611683,
+   "n": 768,
+   "mag_ratio_geomean": 1.233184227353212
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.652722181711909,
+   "cos_sem": 0.01614740992162966,
+   "n": 768,
+   "mag_ratio_geomean": 3.3786886553607967
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.11740200208045755,
+   "cos_sem": 0.013939805743181048,
+   "n": 768,
+   "mag_ratio_geomean": 1.2505602692604458
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.788031286301365,
+   "cos_sem": 0.013517565020708087,
+   "n": 768,
+   "mag_ratio_geomean": 0.9640919363096578
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.3028774510693753,
+   "cos_sem": 0.020280529363069566,
+   "n": 768,
+   "mag_ratio_geomean": 2.4467778229020065
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.30018784313394,
+   "cos_sem": 0.02064306523680142,
+   "n": 768,
+   "mag_ratio_geomean": 2.4312883199821673
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.5571066155023235,
+   "cos_sem": 0.01281565361672607,
+   "n": 768,
+   "mag_ratio_geomean": 2.1112735688766966
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0169490829497096,
+   "cos_sem": 0.0029339608536146085,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "art_K",
+   "cos_mean": 0.5476590631387218,
+   "cos_sem": 0.018851194416546504,
+   "n": 768,
+   "mag_ratio_geomean": 8.256044959623297
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "art_pop",
+   "cos_mean": 0.554517659787927,
+   "cos_sem": 0.018891965062276944,
+   "n": 768,
+   "mag_ratio_geomean": 8.24704130058117
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "kde_h1",
+   "cos_mean": 0.05892770732872652,
+   "cos_sem": 0.01137468216149679,
+   "n": 768,
+   "mag_ratio_geomean": 2.0154429568915946
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.6254179590934434,
+   "cos_sem": 0.01494993352450607,
+   "n": 768,
+   "mag_ratio_geomean": 5.7681054985688665
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.049631517937783226,
+   "cos_sem": 0.011369462867431254,
+   "n": 768,
+   "mag_ratio_geomean": 2.020169641662411
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.6709968948790644,
+   "cos_sem": 0.015548714673401428,
+   "n": 768,
+   "mag_ratio_geomean": 0.9914434220852069
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.27904166329499924,
+   "cos_sem": 0.019288922468362564,
+   "n": 768,
+   "mag_ratio_geomean": 4.898567642635091
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.2740866482170951,
+   "cos_sem": 0.01970912231342866,
+   "n": 768,
+   "mag_ratio_geomean": 4.84022590329921
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.37020621362820444,
+   "cos_sem": 0.010801268647345368,
+   "n": 768,
+   "mag_ratio_geomean": 3.357113927546941
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0010800230676438,
+   "cos_sem": 0.00027408214547615633,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "art_K",
+   "cos_mean": 0.5185533620406001,
+   "cos_sem": 0.019600447893008126,
+   "n": 768,
+   "mag_ratio_geomean": 15.964017399685076
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "art_pop",
+   "cos_mean": 0.5192779017252497,
+   "cos_sem": 0.019669371400552454,
+   "n": 768,
+   "mag_ratio_geomean": 15.946607784026208
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "kde_h1",
+   "cos_mean": 0.02456434280866972,
+   "cos_sem": 0.008856513778560487,
+   "n": 768,
+   "mag_ratio_geomean": 3.193488171888946
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.6697516859613103,
+   "cos_sem": 0.012293316889512766,
+   "n": 768,
+   "mag_ratio_geomean": 8.556885724368392
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.024036553814784783,
+   "cos_sem": 0.008842682901822219,
+   "n": 768,
+   "mag_ratio_geomean": 3.194766147139991
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.5757221446174979,
+   "cos_sem": 0.015221939079386577,
+   "n": 768,
+   "mag_ratio_geomean": 1.0802499476922782
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.30599940099079265,
+   "cos_sem": 0.01514207615891904,
+   "n": 768,
+   "mag_ratio_geomean": 7.882504130528462
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.3063305407587597,
+   "cos_sem": 0.01564156841853846,
+   "n": 768,
+   "mag_ratio_geomean": 7.771606685104659
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.2357536531147516,
+   "cos_sem": 0.007945053710907644,
+   "n": 768,
+   "mag_ratio_geomean": 5.155634897305562
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.00002962776172,
+   "cos_sem": 1.0836076449005102e-05,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "art_K",
+   "cos_mean": 0.5119141891417051,
+   "cos_sem": 0.019378788102309155,
+   "n": 768,
+   "mag_ratio_geomean": 30.254512001478616
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "art_pop",
+   "cos_mean": 0.5101011419019441,
+   "cos_sem": 0.01938648784627757,
+   "n": 768,
+   "mag_ratio_geomean": 30.221517836369355
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "kde_h1",
+   "cos_mean": 0.004519578698625276,
+   "cos_sem": 0.006805134879249469,
+   "n": 768,
+   "mag_ratio_geomean": 4.931534574610483
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.639912173275739,
+   "cos_sem": 0.01305239550392889,
+   "n": 768,
+   "mag_ratio_geomean": 12.143101853405177
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "one_sample_ode",
+   "cos_mean": 0.00451411818014712,
+   "cos_sem": 0.006805118211912301,
+   "n": 768,
+   "mag_ratio_geomean": 4.931607551255421
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.502246447602992,
+   "cos_sem": 0.01334620291663951,
+   "n": 768,
+   "mag_ratio_geomean": 1.2190142470447498
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.28241213233988466,
+   "cos_sem": 0.010282903239855225,
+   "n": 768,
+   "mag_ratio_geomean": 11.663997503465641
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.2926005665771166,
+   "cos_sem": 0.010386415915781213,
+   "n": 768,
+   "mag_ratio_geomean": 11.430765344495441
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.15661493609765822,
+   "cos_sem": 0.005481913799076255,
+   "n": 768,
+   "mag_ratio_geomean": 7.6531217020924425
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0000001495052733,
+   "cos_sem": 8.391675506396443e-08,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "art_K",
+   "cos_mean": 0.5052963144442085,
+   "cos_sem": 0.018787136285196047,
+   "n": 768,
+   "mag_ratio_geomean": 60.77693035314929
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "art_pop",
+   "cos_mean": 0.5052320332564842,
+   "cos_sem": 0.01873947647598439,
+   "n": 768,
+   "mag_ratio_geomean": 60.71064985671266
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "kde_h1",
+   "cos_mean": -0.010347984816776746,
+   "cos_sem": 0.005443337477372785,
+   "n": 768,
+   "mag_ratio_geomean": 7.666461504353675
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.5286855115359185,
+   "cos_sem": 0.014453764952540853,
+   "n": 768,
+   "mag_ratio_geomean": 15.29293439326473
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "one_sample_ode",
+   "cos_mean": -0.010347982678141887,
+   "cos_sem": 0.0054433372693776325,
+   "n": 768,
+   "mag_ratio_geomean": 7.666462196144969
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.41806693096877473,
+   "cos_sem": 0.010937397792546195,
+   "n": 768,
+   "mag_ratio_geomean": 1.4364895685929084
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.21416841260593533,
+   "cos_sem": 0.007342308272014346,
+   "n": 768,
+   "mag_ratio_geomean": 18.26216996128471
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.22794253941080397,
+   "cos_sem": 0.007340550372130574,
+   "n": 768,
+   "mag_ratio_geomean": 17.849728602281225
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.11730417813547506,
+   "cos_sem": 0.004002874934602226,
+   "n": 768,
+   "mag_ratio_geomean": 11.308239087610787
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0000000000027356,
+   "cos_sem": 1.9074925814125443e-12,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "art_K",
+   "cos_mean": 0.4995775788554664,
+   "cos_sem": 0.018079979087321545,
+   "n": 768,
+   "mag_ratio_geomean": 153.47942905484675
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "art_pop",
+   "cos_mean": 0.5025596610112965,
+   "cos_sem": 0.017962741493023678,
+   "n": 768,
+   "mag_ratio_geomean": 153.3120515204524
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "kde_h1",
+   "cos_mean": -0.023708764551873217,
+   "cos_sem": 0.004686386437612889,
+   "n": 768,
+   "mag_ratio_geomean": 13.162696051231952
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "kde_hd2",
+   "cos_mean": 0.2688783153032254,
+   "cos_sem": 0.011508034010886951,
+   "n": 768,
+   "mag_ratio_geomean": 15.150152839447292
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "one_sample_ode",
+   "cos_mean": -0.023708764551705674,
+   "cos_sem": 0.004686386437610577,
+   "n": 768,
+   "mag_ratio_geomean": 13.162696051261262
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.3121699548028249,
+   "cos_sem": 0.008235580421760407,
+   "n": 768,
+   "mag_ratio_geomean": 1.8579726828324243
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.16166593848553823,
+   "cos_sem": 0.00535935037356565,
+   "n": 768,
+   "mag_ratio_geomean": 33.242678620970345
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.17934002372655058,
+   "cos_sem": 0.005276268122582598,
+   "n": 768,
+   "mag_ratio_geomean": 32.350861389358144
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.09762429594254407,
+   "cos_sem": 0.003290391728402663,
+   "n": 768,
+   "mag_ratio_geomean": 17.827229886790157
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "art_K",
+   "cos_mean": 0.4872381457530281,
+   "cos_sem": 0.017290324933092845,
+   "n": 768,
+   "mag_ratio_geomean": 681.9762596823631
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "art_pop",
+   "cos_mean": 0.4940494759567115,
+   "cos_sem": 0.017079001283582907,
+   "n": 768,
+   "mag_ratio_geomean": 681.2325280594085
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "kde_h1",
+   "cos_mean": -0.03768317688667671,
+   "cos_sem": 0.0048284365462374825,
+   "n": 768,
+   "mag_ratio_geomean": 25.73386436054523
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "kde_hd2",
+   "cos_mean": -0.03109972741052876,
+   "cos_sem": 0.004942009974868188,
+   "n": 768,
+   "mag_ratio_geomean": 25.464499608339118
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "one_sample_ode",
+   "cos_mean": -0.03768317688667671,
+   "cos_sem": 0.0048284365462374825,
+   "n": 768,
+   "mag_ratio_geomean": 25.73386436054523
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.19814785962692683,
+   "cos_sem": 0.005279599749871773,
+   "n": 768,
+   "mag_ratio_geomean": 2.6770847238909505
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.13308427658650593,
+   "cos_sem": 0.0045166755268880995,
+   "n": 768,
+   "mag_ratio_geomean": 74.04446806672615
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.15441191538036403,
+   "cos_sem": 0.004349223235480844,
+   "n": 768,
+   "mag_ratio_geomean": 71.85709353449478
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.09704642111592061,
+   "cos_sem": 0.003361134515879195,
+   "n": 768,
+   "mag_ratio_geomean": 29.04379008121668
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "art_K",
+   "cos_mean": 0.4817303381338602,
+   "cos_sem": 0.016911483618771473,
+   "n": 768,
+   "mag_ratio_geomean": 2300.5612909152974
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "art_pop",
+   "cos_mean": 0.4899973091644146,
+   "cos_sem": 0.01667478152473504,
+   "n": 768,
+   "mag_ratio_geomean": 2298.052405659681
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "kde_h1",
+   "cos_mean": -0.047340769745470114,
+   "cos_sem": 0.005473576345780702,
+   "n": 768,
+   "mag_ratio_geomean": 34.54851844602298
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "kde_hd2",
+   "cos_mean": -0.047336978856716914,
+   "cos_sem": 0.00547358419673679,
+   "n": 768,
+   "mag_ratio_geomean": 34.54709748179481
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "one_sample_ode",
+   "cos_mean": -0.047340769745470114,
+   "cos_sem": 0.005473576345780702,
+   "n": 768,
+   "mag_ratio_geomean": 34.54851844602298
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.15993379369348068,
+   "cos_sem": 0.004120623407224017,
+   "n": 768,
+   "mag_ratio_geomean": 3.198054749750339
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.13291995880511126,
+   "cos_sem": 0.004545543559634931,
+   "n": 768,
+   "mag_ratio_geomean": 109.92728243040177
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.1555685828306511,
+   "cos_sem": 0.00434433447379881,
+   "n": 768,
+   "mag_ratio_geomean": 106.64054971321096
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.10812665698990888,
+   "cos_sem": 0.003776893297233903,
+   "n": 768,
+   "mag_ratio_geomean": 34.47657239691406
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "_ess_kde_h1",
+   "cos_mean": 1.0,
+   "cos_sem": 0.0,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "art_K",
+   "cos_mean": 0.47684070377622706,
+   "cos_sem": 0.01669499238791651,
+   "n": 768,
+   "mag_ratio_geomean": 9239.713152558013
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "art_pop",
+   "cos_mean": 0.48599854994739267,
+   "cos_sem": 0.016443891717759295,
+   "n": 768,
+   "mag_ratio_geomean": 9229.636750687663
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "kde_h1",
+   "cos_mean": -0.054991669205176986,
+   "cos_sem": 0.005967941379926116,
+   "n": 768,
+   "mag_ratio_geomean": 38.746969341385665
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "kde_hd2",
+   "cos_mean": -0.05499166920518147,
+   "cos_sem": 0.0059679413799258955,
+   "n": 768,
+   "mag_ratio_geomean": 38.74696934135841
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "one_sample_ode",
+   "cos_mean": -0.054991669205176986,
+   "cos_sem": 0.005967941379926116,
+   "n": 768,
+   "mag_ratio_geomean": 38.746969341385665
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "tweedie_ls",
+   "cos_mean": 0.1415654709872379,
+   "cos_sem": 0.003653229911905347,
+   "n": 768,
+   "mag_ratio_geomean": 3.4989503990783173
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "tweedie_transport",
+   "cos_mean": 0.13340596643595817,
+   "cos_sem": 0.0046895158905176535,
+   "n": 768,
+   "mag_ratio_geomean": 133.69625194449014
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "tweedie_transport_pop",
+   "cos_mean": 0.15634191207792345,
+   "cos_sem": 0.0044988810640215465,
+   "n": 768,
+   "mag_ratio_geomean": 129.70810210979724
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "wiener_diag",
+   "cos_mean": 0.11446620660185593,
+   "cos_sem": 0.004042951314332655,
+   "n": 768,
+   "mag_ratio_geomean": 36.84346676607447
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.007789505716308597,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8922785934913541,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.16252802733784003,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9642857142857144,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8782211292643514,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.5052414392552455,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.9230769230769231,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8560031937252328,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.7677381578661682,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.8749999999999999,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.8639468567760443,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.8968452454398719,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.818181818181818,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.9105516843180387,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9506292230032567,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.75,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.9609571189515926,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.974745164225864,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.6666666666666667,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.9813313171459541,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9878721889629265,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.5625,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.9694048261698655,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9953238696060176,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.4285714285714285,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.9253124942558945,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9989723949919913,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.24999999999999994,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.830380344719576,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9996999439966437,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.15,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.7733258668600523,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "_H1_inter_share",
+   "cos_mean": 0.9999258252465663,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 0.08,
+   "estimator": "_coarse_energy_gt",
+   "cos_mean": 0.7428923583735431,
+   "n": 32
+  },
+  {
+   "reward": "quadratic",
+   "t": 1.0,
+   "estimator": "_coarse_energy_G",
+   "cos_mean": 0.8924010565738598,
+   "n": 32
+  }
+ ]
+}

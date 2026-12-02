@@ -1,0 +1,7 @@
+extends: sd3_pickscore_small_schedule.yaml
+name: diffrl-sd3-pickscore-small-schedule-anti
+sampling:
+  options:
+    antithetic: true
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_schedule_anti

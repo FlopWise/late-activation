@@ -1,0 +1,7 @@
+extends: sd3_pickscore_small_schedule_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-schedule-skip-lr15e5
+sampling:
+  options:
+    train_timesteps: [0, 1, 2, 3, 4, 5]
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_schedule_skip_lr15e5

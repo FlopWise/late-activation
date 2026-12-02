@@ -1,0 +1,8 @@
+extends: sd3_pickscore_small_spectral_anti.yaml
+name: diffrl-sd3-pickscore-small-spectral-as
+algorithm:
+  options:
+    statewise:
+      smooth: 4.0
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_spectral_as

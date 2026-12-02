@@ -1,0 +1,12 @@
+extends: sd3_pickscore_small_art.yaml
+name: diffrl-sd3-pickscore-small-pullback
+algorithm:
+  options:
+    statewise:
+      mode: pullback
+      delta: 0.05
+      microbatch: 12
+    loss:
+      direction_normalization: none
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_pullback

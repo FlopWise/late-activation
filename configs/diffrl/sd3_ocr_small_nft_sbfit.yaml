@@ -1,0 +1,10 @@
+extends: sd3_ocr_small_nft.yaml
+name: diffrl-sd3-ocr-small-nft-sbfit
+algorithm:
+  options:
+    state_baseline:
+      weights: [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+      fit: true
+      consistency: 0.5
+runtime:
+  output_dir: ${RUNS}/sd3_ocr_small_nft_sbfit

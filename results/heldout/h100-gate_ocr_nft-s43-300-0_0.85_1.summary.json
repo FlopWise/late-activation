@@ -1,0 +1,16 @@
+{
+ "checkpoint": "runs/diffrl/sd3_ocr_small_nft-s43/checkpoints/step-000000300-31b8a86f7a634b7bbd1cd976e8aa2b46/shared.pt",
+ "ema": "nft_eval_ema",
+ "gate": "0:0.85:1",
+ "prompts": 256,
+ "seeds": 4,
+ "steps": 40,
+ "diversity": {
+  "mean": 0.9177162647247314,
+  "sem": 0.009781959466636181
+ },
+ "ocr": {
+  "mean": 0.8592115640640259,
+  "sem": 0.006919440347701311
+ }
+}

@@ -1,0 +1,7 @@
+extends: sd3_pickscore_small_flash.yaml
+name: diffrl-sd3-pickscore-k4-flash
+sampling:
+  prompts_per_rollout: 48
+  samples_per_prompt: 4
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_k4_flash

@@ -1,0 +1,6 @@
+extends: sd3_pickscore_k4_schedule.yaml
+name: diffrl-sd3-pickscore-k4-schedule-lr15e5
+training:
+  learning_rate: 0.00015
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_k4_schedule_lr15e5

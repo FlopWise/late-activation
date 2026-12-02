@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the paper."
+title: "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/FlopWise/late-activation"
+authors:
+  - family-names: Li
+    given-names: Runguo
+    affiliation: University of Illinois Urbana-Champaign
+  - family-names: Wang
+    given-names: Zijia
+    affiliation: University of Oxford
+  - family-names: Wang
+    given-names: Minglei
+    affiliation: University of Science and Technology of China
+  - family-names: Aiersilan
+    given-names: Aizierjiang
+    affiliation: George Washington University
+  - family-names: He
+    given-names: Liang
+    affiliation: Tongji University
+  - family-names: Xiao
+    given-names: Xi
+    affiliation: University of Alabama at Birmingham
+  - family-names: Wang
+    given-names: Zixia
+    affiliation: University of Exeter
+  - family-names: Lu
+    given-names: Dezhen
+    affiliation: Eberhard-Karls-Universität Tübingen
+  - family-names: Wu
+    given-names: Qingpo
+    affiliation: Peking University

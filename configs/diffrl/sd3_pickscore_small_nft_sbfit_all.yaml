@@ -1,0 +1,8 @@
+extends: sd3_pickscore_small_nft_sbfit.yaml
+name: diffrl-sd3-pickscore-small-nft-sbfit-all
+algorithm:
+  options:
+    state_baseline:
+      weights: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_sbfit_all

@@ -1,0 +1,28 @@
+# run outputs, model caches and local environments (never committed)
+runs/
+hf/
+assets/
+envs/
+.venv/
+wandb/
+*.lora.pt
+*.pt
+
+# Python and tooling
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# LaTeX and OS files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.brf
+paper/*.pdf
+.DS_Store

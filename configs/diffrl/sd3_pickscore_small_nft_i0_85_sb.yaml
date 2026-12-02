@@ -1,0 +1,12 @@
+extends: sd3_pickscore_small_nft_i0_85.yaml
+name: diffrl-sd3-pickscore-small-nft-i0-85-sb
+algorithm:
+  options:
+    state_baseline:
+      weights: [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+      fit: true
+      consistency: 0
+      max_w: 0.85
+runtime:
+  checkpoint_at_updates: []
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_i0_85_sb

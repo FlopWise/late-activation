@@ -1,0 +1,14 @@
+extends: sd3_ocr_small_art.yaml
+name: diffrl-sd3-ocr-small-art-hyb-ref
+algorithm:
+  options:
+    training_states: renoised
+    hybrid:
+      sample_weights: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    loss:
+      direction_normalization: none
+    reference:
+      rate: 0.005
+      maximum: 0.9
+runtime:
+  output_dir: ${RUNS}/sd3_ocr_small_art_hyb_ref

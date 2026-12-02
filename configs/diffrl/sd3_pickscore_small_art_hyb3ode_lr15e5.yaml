@@ -1,0 +1,14 @@
+extends: sd3_pickscore_small_art_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art-hyb3ode-lr15e5
+algorithm:
+  options:
+    hybrid:
+      sample_weights: [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    loss:
+      direction_normalization: none
+    evaluation_ema:
+      enabled: true
+      decay: 0.9
+      extra_decays: [0.97, 0.99]
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_hyb3ode_lr15e5

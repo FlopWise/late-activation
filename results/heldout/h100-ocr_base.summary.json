@@ -1,0 +1,16 @@
+{
+ "checkpoint": "base",
+ "ema": null,
+ "gate": null,
+ "prompts": 256,
+ "seeds": 4,
+ "steps": 40,
+ "diversity": {
+  "mean": 0.9930434226989746,
+  "sem": 0.009929666295647621
+ },
+ "ocr": {
+  "mean": 0.11624400317668915,
+  "sem": 0.005982918664813042
+ }
+}

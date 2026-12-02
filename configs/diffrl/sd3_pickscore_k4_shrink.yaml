@@ -1,0 +1,12 @@
+extends: sd3_pickscore_small_shrink.yaml
+name: diffrl-sd3-pickscore-k4-shrink
+sampling:
+  prompts_per_rollout: 48
+  samples_per_prompt: 4
+algorithm:
+  options:
+    evaluation_ema:
+      enabled: true
+      decay: 0.9
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_k4_shrink

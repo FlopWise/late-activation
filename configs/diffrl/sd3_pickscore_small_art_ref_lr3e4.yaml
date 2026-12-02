@@ -1,0 +1,6 @@
+extends: sd3_pickscore_small_art_ref_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art-ref-lr3e4
+training:
+  learning_rate: 0.0003
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_ref_lr3e4

@@ -1,0 +1,10 @@
+\begin{tabular}{lccccccc}
+\toprule
+Method & $n$ & $\Delta$PickScore & HPSv2.1 & CLIPScore & Div.\ latent & Div.\ CLIP & Drift \\
+\midrule
+DiffusionNFT (EMA) & 3 & $3.290_{\pm 0.029}$ & $0.326_{\pm 0.002}$ & $26.89_{\pm 0.11}$ & $0.753_{\pm 0.004}$ & $0.120_{\pm 0.002}$ & $0.798_{\pm 0.007}$ \\
+NFT + state baseline & 3 & $3.301_{\pm 0.008}$ & $0.325_{\pm 0.001}$ & $26.72_{\pm 0.12}$ & $0.746_{\pm 0.011}$ & $0.118_{\pm 0.003}$ & $0.785_{\pm 0.013}$ \\
+NFT + state baseline, lr $4.5\times10^{-4}$ & 3 & $3.277_{\pm 0.035}$ & $0.323_{\pm 0.001}$ & $26.93_{\pm 0.22}$ & $0.735_{\pm 0.005}$ & $0.122_{\pm 0.002}$ & $0.782_{\pm 0.007}$ \\
+DiffusionNFT, lr $4.5\times10^{-4}$ & 2 & $3.187_{\pm 0.023}$ & $0.322_{\pm 0.004}$ & $26.60_{\pm 0.20}$ & $0.722_{\pm 0.027}$ & $0.119_{\pm 0.004}$ & $0.790_{\pm 0.024}$ \\
+\bottomrule
+\end{tabular}

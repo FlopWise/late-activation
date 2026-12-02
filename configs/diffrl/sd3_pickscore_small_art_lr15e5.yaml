@@ -1,0 +1,11 @@
+extends: sd3_pickscore_small_art.yaml
+name: diffrl-sd3-pickscore-small-art-lr15e5
+training:
+  learning_rate: 0.00015
+algorithm:
+  options:
+    evaluation_ema:
+      enabled: true
+      decay: 0.9
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_lr15e5

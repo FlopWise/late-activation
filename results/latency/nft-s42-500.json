@@ -1,0 +1,148 @@
+{
+ "checkpoint": "runs/diffrl/sd3_pickscore_full_nft-s42/checkpoints/step-000000500-339caa35eb2041179339a09cd59593eb/shared.pt",
+ "ema": "nft_eval_ema",
+ "prompts": 8,
+ "seeds": 4,
+ "steps": 40,
+ "device": "NVIDIA H100",
+ "results": {
+  "base": {
+   "seconds_per_image": 0.77956068754429,
+   "evaluations_per_step": 1.0
+  },
+  "full": {
+   "seconds_per_image": 0.6832569873949979,
+   "evaluations_per_step": 1.0
+  },
+  "merged": {
+   "seconds_per_image": 0.6015337534772698,
+   "evaluations_per_step": 1.0
+  },
+  "0:0.98:1": {
+   "seconds_per_image": 0.6907110814645421,
+   "evaluations_per_step": 1.0
+  },
+  "0:0.96:1": {
+   "seconds_per_image": 0.6955617592320777,
+   "evaluations_per_step": 1.0
+  },
+  "0:0.85:1": {
+   "seconds_per_image": 0.7171548303740565,
+   "evaluations_per_step": 1.0
+  },
+  "0:1:0.75": {
+   "seconds_per_image": 1.3559771127765998,
+   "evaluations_per_step": 2.0
+  },
+  "aigu:0.25": {
+   "seconds_per_image": 1.335606704786187,
+   "evaluations_per_step": 1.975
+  },
+  "ramp:0.93:0.99": {
+   "seconds_per_image": 0.7881651395582594,
+   "evaluations_per_step": 1.15
+  },
+  "lora+0:1:0.75": {
+   "seconds_per_image": 0.6842961137590464,
+   "evaluations_per_step": 1.0
+  },
+  "lora+aigu:0.25": {
+   "seconds_per_image": 0.686593582999194,
+   "evaluations_per_step": 1.0
+  }
+ },
+ "rounds": [
+  {
+   "base": {
+    "seconds_per_image": 0.7770661896502133,
+    "evaluations_per_step": 1.0
+   },
+   "full": {
+    "seconds_per_image": 0.6828292207501363,
+    "evaluations_per_step": 1.0
+   },
+   "merged": {
+    "seconds_per_image": 0.6013974548550323,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.98:1": {
+    "seconds_per_image": 0.6904810463311151,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.96:1": {
+    "seconds_per_image": 0.6952715958759654,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.85:1": {
+    "seconds_per_image": 0.7166499094164465,
+    "evaluations_per_step": 1.0
+   },
+   "0:1:0.75": {
+    "seconds_per_image": 1.3483078210265376,
+    "evaluations_per_step": 2.0
+   },
+   "aigu:0.25": {
+    "seconds_per_image": 1.3341826727846637,
+    "evaluations_per_step": 1.975
+   },
+   "ramp:0.93:0.99": {
+    "seconds_per_image": 0.7879757526388858,
+    "evaluations_per_step": 1.15
+   },
+   "lora+0:1:0.75": {
+    "seconds_per_image": 0.6840521382691804,
+    "evaluations_per_step": 1.0
+   },
+   "lora+aigu:0.25": {
+    "seconds_per_image": 0.6865667460369878,
+    "evaluations_per_step": 1.0
+   }
+  },
+  {
+   "base": {
+    "seconds_per_image": 0.77956068754429,
+    "evaluations_per_step": 1.0
+   },
+   "full": {
+    "seconds_per_image": 0.6832569873949979,
+    "evaluations_per_step": 1.0
+   },
+   "merged": {
+    "seconds_per_image": 0.6015337534772698,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.98:1": {
+    "seconds_per_image": 0.6907110814645421,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.96:1": {
+    "seconds_per_image": 0.6955617592320777,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.85:1": {
+    "seconds_per_image": 0.7171548303740565,
+    "evaluations_per_step": 1.0
+   },
+   "0:1:0.75": {
+    "seconds_per_image": 1.3559771127765998,
+    "evaluations_per_step": 2.0
+   },
+   "aigu:0.25": {
+    "seconds_per_image": 1.335606704786187,
+    "evaluations_per_step": 1.975
+   },
+   "ramp:0.93:0.99": {
+    "seconds_per_image": 0.7881651395582594,
+    "evaluations_per_step": 1.15
+   },
+   "lora+0:1:0.75": {
+    "seconds_per_image": 0.6842961137590464,
+    "evaluations_per_step": 1.0
+   },
+   "lora+aigu:0.25": {
+    "seconds_per_image": 0.686593582999194,
+    "evaluations_per_step": 1.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+extends:
+  - ../paper/image/sd3_pickscore_art.yaml
+name: diffrl-sd3-pickscore-full-art
+evaluation:
+  every_updates: 100
+  at_updates: []
+runtime:
+  log: jsonl
+  output_dir: ${RUNS}/sd3_pickscore_full_art
+  checkpoint_every: 100
+  checkpoint_at_updates: []

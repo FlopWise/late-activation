@@ -1,0 +1,11 @@
+extends: sd3_ocr_small_art.yaml
+name: diffrl-sd3-ocr-small-schedule
+algorithm:
+  options:
+    statewise:
+      mode: schedule
+      weights: [1.0, 0.24, 0.17, 0.08, 0.03, 0.015, 0.0, 0.0, 0.0, 0.0]
+    loss:
+      direction_normalization: none
+runtime:
+  output_dir: ${RUNS}/sd3_ocr_small_schedule

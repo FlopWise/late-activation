@@ -1,0 +1,16 @@
+\begin{tabular}{lcrrrrrr}
+\toprule
+ & & \multicolumn{3}{c}{$t \le 0.96$} & \multicolumn{3}{c}{$t \le 0.93$} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8}
+Method, reward, scale & $n$ & Gain & Div. & Drift & Gain & Div. & Drift \\
+\midrule
+NFT, PickScore, paper & 3 & 96\% & $+25\%$ & $-23\%$ & 92\% & $+42\%$ & $-34\%$ \\
+NFT, PickScore, small & 3 & 95\% & $+27\%$ & $-26\%$ & 90\% & $+42\%$ & $-38\%$ \\
+NFT, HPSv2.1, small & 2 & 95\% & $+30\%$ & $-22\%$ & 90\% & $+48\%$ & $-34\%$ \\
+NFT, OCR, small$^\dagger$ & 2 & 99\% & $+42\%$ & -- & 97\% & $+52\%$ & -- \\
+ART, PickScore, paper & 2 & 99\% & $+22\%$ & $-16\%$ & 97\% & $+41\%$ & $-25\%$ \\
+Renoised ART, paper & 2 & 99\% & $+18\%$ & $-15\%$ & 97\% & $+32\%$ & $-24\%$ \\
+Flow-GRPO-Fast, small & 1 & 93\% & $+21\%$ & $-26\%$ & 85\% & $+36\%$ & $-39\%$ \\
+Flow-GRPO, released$^\ddagger$ & 1 & 81\% & $+20\%$ & $-36\%$ & 64\% & $+30\%$ & $-54\%$ \\
+\bottomrule
+\end{tabular}

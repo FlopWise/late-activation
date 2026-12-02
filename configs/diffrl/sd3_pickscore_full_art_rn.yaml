@@ -1,0 +1,7 @@
+extends: sd3_pickscore_full_art.yaml
+name: diffrl-sd3-pickscore-full-art-rn
+algorithm:
+  options:
+    training_states: renoised
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_full_art_rn

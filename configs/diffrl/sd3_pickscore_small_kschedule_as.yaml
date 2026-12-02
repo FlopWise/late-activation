@@ -1,0 +1,11 @@
+extends: sd3_pickscore_small_kschedule.yaml
+name: diffrl-sd3-pickscore-small-kschedule-as
+sampling:
+  options:
+    antithetic: true
+algorithm:
+  options:
+    statewise:
+      smooth: 4.0
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_kschedule_as

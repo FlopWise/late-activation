@@ -1,0 +1,10 @@
+extends: sd3_pickscore_small_art_rn_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art_hyb3_lr15e5
+algorithm:
+  options:
+    hybrid:
+      sample_weights: [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    loss:
+      direction_normalization: none
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_hyb3_lr15e5

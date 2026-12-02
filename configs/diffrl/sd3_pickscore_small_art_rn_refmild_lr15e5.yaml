@@ -1,0 +1,9 @@
+extends: sd3_pickscore_small_art_rn_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art-rn-refmild-lr15e5
+algorithm:
+  options:
+    reference:
+      rate: 0.001
+      maximum: 0.5
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_rn_refmild_lr15e5

@@ -1,0 +1,17 @@
+extends: sd3_pickscore_small_art_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art-kernel-state-lr15e5
+algorithm:
+  options:
+    statewise:
+      mode: kernel
+      pool: 8
+      bandwidth: 1.0
+      normalize: state
+    loss:
+      direction_normalization: none
+    evaluation_ema:
+      enabled: true
+      decay: 0.9
+      extra_decays: [0.97, 0.99]
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_kernel_state_lr15e5

@@ -1,0 +1,19 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & & & \multicolumn{3}{c}{Diversity} & & \\
+\cmidrule(lr){4-6}
+Sampling & $\Delta$Pick & HPS & Lat. & CLIP & DINO & Drift & ms \\
+\midrule
+\multicolumn{8}{l}{\emph{AIG, $t$ = noise level}} \\
+AIG, $p = 0.25$ & 3.37 & 0.319 & 0.846 & 0.151 & 0.280 & 0.562 & -- \\
+AIG, $p = 0.5$ & 2.80 & 0.299 & 0.928 & 0.193 & 0.373 & 0.395 & -- \\
+\multicolumn{8}{l}{\emph{AIG-u, $t$ = fraction of steps}} \\
+AIG-u, $p = 0.25$ & 3.53 & 0.325 & 0.821 & 0.134 & 0.246 & 0.629 & 1382 \\
+AIG-u, $p = 0.5$ & 3.27 & 0.316 & 0.880 & 0.160 & 0.301 & 0.512 & -- \\
+\multicolumn{8}{l}{\emph{Late activation}} \\
+$\tau = 0.96$ & 3.54 & 0.327 & 0.884 & 0.135 & 0.248 & 0.615 & 707 \\
+$\tau = 0.93$ & 3.37 & 0.321 & 0.944 & 0.154 & 0.292 & 0.525 & -- \\
+$\tau = 0.90$ & 3.22 & 0.316 & 0.971 & 0.167 & -- & 0.473 & -- \\
+$\tau = 0.85$ & 2.87 & 0.305 & 1.010 & 0.195 & 0.373 & 0.378 & 734 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,184 @@
+{
+ "checkpoint": "runs/diffrl/sd3_pickscore_full_nft-s42/checkpoints/step-000000500-339caa35eb2041179339a09cd59593eb/shared.pt",
+ "ema": "nft_eval_ema",
+ "prompts": 8,
+ "seeds": 4,
+ "steps": 40,
+ "device": "NVIDIA H100",
+ "results": {
+  "base": {
+   "seconds_per_image": 0.815588022582233,
+   "evaluations_per_step": 1.0
+  },
+  "full": {
+   "seconds_per_image": 0.6913428762636613,
+   "evaluations_per_step": 1.0
+  },
+  "merged": {
+   "seconds_per_image": 0.6072867606417276,
+   "evaluations_per_step": 1.0
+  },
+  "0:0.98:1": {
+   "seconds_per_image": 0.7003404008864891,
+   "evaluations_per_step": 1.0
+  },
+  "0:0.96:1": {
+   "seconds_per_image": 0.7066005074011628,
+   "evaluations_per_step": 1.0
+  },
+  "0:0.85:1": {
+   "seconds_per_image": 0.7335864792985376,
+   "evaluations_per_step": 1.0
+  },
+  "merge+0:0.98:1": {
+   "seconds_per_image": 0.6080347668903414,
+   "evaluations_per_step": 1.0
+  },
+  "merge+0:0.96:1": {
+   "seconds_per_image": 0.6079631579632405,
+   "evaluations_per_step": 1.0
+  },
+  "merge+0:0.85:1": {
+   "seconds_per_image": 0.6080376389145385,
+   "evaluations_per_step": 1.0
+  },
+  "0:1:0.75": {
+   "seconds_per_image": 1.4050205453822855,
+   "evaluations_per_step": 2.0
+  },
+  "aigu:0.25": {
+   "seconds_per_image": 1.3816282046900596,
+   "evaluations_per_step": 1.975
+  },
+  "ramp:0.93:0.99": {
+   "seconds_per_image": 0.8040824749623425,
+   "evaluations_per_step": 1.15
+  },
+  "lora+0:1:0.75": {
+   "seconds_per_image": 0.6978671912802383,
+   "evaluations_per_step": 1.0
+  },
+  "lora+aigu:0.25": {
+   "seconds_per_image": 0.6978746064996812,
+   "evaluations_per_step": 1.0
+  }
+ },
+ "rounds": [
+  {
+   "base": {
+    "seconds_per_image": 0.7736347567406483,
+    "evaluations_per_step": 1.0
+   },
+   "full": {
+    "seconds_per_image": 0.6836811816028785,
+    "evaluations_per_step": 1.0
+   },
+   "merged": {
+    "seconds_per_image": 0.602004701650003,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.98:1": {
+    "seconds_per_image": 0.690901229827432,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.96:1": {
+    "seconds_per_image": 0.6953737000003457,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.85:1": {
+    "seconds_per_image": 0.7150466702587437,
+    "evaluations_per_step": 1.0
+   },
+   "merge+0:0.98:1": {
+    "seconds_per_image": 0.6027391713578254,
+    "evaluations_per_step": 1.0
+   },
+   "merge+0:0.96:1": {
+    "seconds_per_image": 0.6026170856493991,
+    "evaluations_per_step": 1.0
+   },
+   "merge+0:0.85:1": {
+    "seconds_per_image": 0.602680516341934,
+    "evaluations_per_step": 1.0
+   },
+   "0:1:0.75": {
+    "seconds_per_image": 1.3374525705876295,
+    "evaluations_per_step": 2.0
+   },
+   "aigu:0.25": {
+    "seconds_per_image": 1.3215465771208983,
+    "evaluations_per_step": 1.975
+   },
+   "ramp:0.93:0.99": {
+    "seconds_per_image": 0.7864611976838205,
+    "evaluations_per_step": 1.15
+   },
+   "lora+0:1:0.75": {
+    "seconds_per_image": 0.689744609670015,
+    "evaluations_per_step": 1.0
+   },
+   "lora+aigu:0.25": {
+    "seconds_per_image": 0.6982805755978916,
+    "evaluations_per_step": 1.0
+   }
+  },
+  {
+   "base": {
+    "seconds_per_image": 0.815588022582233,
+    "evaluations_per_step": 1.0
+   },
+   "full": {
+    "seconds_per_image": 0.6913428762636613,
+    "evaluations_per_step": 1.0
+   },
+   "merged": {
+    "seconds_per_image": 0.6072867606417276,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.98:1": {
+    "seconds_per_image": 0.7003404008864891,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.96:1": {
+    "seconds_per_image": 0.7066005074011628,
+    "evaluations_per_step": 1.0
+   },
+   "0:0.85:1": {
+    "seconds_per_image": 0.7335864792985376,
+    "evaluations_per_step": 1.0
+   },
+   "merge+0:0.98:1": {
+    "seconds_per_image": 0.6080347668903414,
+    "evaluations_per_step": 1.0
+   },
+   "merge+0:0.96:1": {
+    "seconds_per_image": 0.6079631579632405,
+    "evaluations_per_step": 1.0
+   },
+   "merge+0:0.85:1": {
+    "seconds_per_image": 0.6080376389145385,
+    "evaluations_per_step": 1.0
+   },
+   "0:1:0.75": {
+    "seconds_per_image": 1.4050205453822855,
+    "evaluations_per_step": 2.0
+   },
+   "aigu:0.25": {
+    "seconds_per_image": 1.3816282046900596,
+    "evaluations_per_step": 1.975
+   },
+   "ramp:0.93:0.99": {
+    "seconds_per_image": 0.8040824749623425,
+    "evaluations_per_step": 1.15
+   },
+   "lora+0:1:0.75": {
+    "seconds_per_image": 0.6978671912802383,
+    "evaluations_per_step": 1.0
+   },
+   "lora+aigu:0.25": {
+    "seconds_per_image": 0.6978746064996812,
+    "evaluations_per_step": 1.0
+   }
+  }
+ ]
+}

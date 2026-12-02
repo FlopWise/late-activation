@@ -1,0 +1,8 @@
+extends: sd3_hps_small_nft_sbfit.yaml
+name: diffrl-sd3-hps-small-nft-sbfit-mid
+algorithm:
+  options:
+    state_baseline:
+      weights: [0, 0, 0, 1, 1, 1, 1, 0, 0, 0]
+runtime:
+  output_dir: ${RUNS}/sd3_hps_small_nft_sbfit_mid

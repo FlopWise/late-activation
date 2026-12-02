@@ -1,0 +1,10 @@
+extends: sd3_pickscore_small_nft_beta05_ft.yaml
+name: diffrl-sd3-pickscore-small-nft-beta05-gft93
+algorithm:
+  options:
+    adapter_interval: [0.0, 0.93]
+sampling:
+  options:
+    train_timestep_count: 8
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_beta05_gft93

@@ -1,0 +1,6 @@
+extends: sd3_pickscore_small_art.yaml
+name: diffrl-sd3-pickscore-small-flash
+training:
+  timestep_selection: first
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_flash

@@ -1,0 +1,10 @@
+extends: sd3_pickscore_small_art.yaml
+name: diffrl-sd3-pickscore-small-spectral
+algorithm:
+  options:
+    statewise:
+      mode: spectral
+    loss:
+      direction_normalization: none
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_spectral

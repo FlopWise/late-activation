@@ -1,0 +1,18 @@
+\begin{tabular}{llllr}
+\toprule
+Variant & Adapter in rollouts & Trained states & Reward tilt & Eval \\
+\midrule
+Base model & -- & -- & -- & 0.762 \\
+NFT & all & all & all & 0.864 \\
+Tilt only at $t > 0.85$ & all & all & $t > 0.85$ & 0.857 \\
+Rollouts gated at 0.96 & $t \le 0.96$ & all & all & 0.863 \\
+Rollouts gated at 0.85 & $t \le 0.85$ & all & all & 0.830 \\
+Tilt only at $t \le 0.85$ & all & all & $t \le 0.85$ & 0.730 \\
+Interval $[0, 0.85]$ & $t \le 0.85$ & $t \le 0.85$ & $t \le 0.85$ & 0.738 \\
+Interval $[0.3, 0.85]$ & $[0.3, 0.85]$ & $[0.3, 0.85]$ & $[0.3, 0.85]$ & 0.728 \\
+Interval, lr $10^{-4}$ & $t \le 0.85$ & $t \le 0.85$ & $t \le 0.85$ & 0.748 \\
+Interval, state baseline & $t \le 0.85$ & $t \le 0.85$ & $t \le 0.85$ & 0.788 \\
+ART & all & visited & all & 0.861 \\
+ART, interval & $t \le 0.85$ & visited & $t \le 0.85$ & 0.801 \\
+\bottomrule
+\end{tabular}

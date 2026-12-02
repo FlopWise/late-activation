@@ -1,0 +1,39 @@
+{
+ "checkpoint": "runs/diffrl/sd3_pickscore_small_art_lr15e5-s43/checkpoints/step-000000200-52cae5e68e7c4c5abf480ddbe0e39a55/shared.pt",
+ "ema": null,
+ "prompts": 256,
+ "seeds": 4,
+ "steps": 40,
+ "diversity": {
+  "mean": 0.8862857818603516,
+  "sem": 0.007279874291270971
+ },
+ "clipscore": {
+  "mean": 26.63756561279297,
+  "sem": 0.15111249685287476
+ },
+ "hpsv2": {
+  "mean": 0.32093340158462524,
+  "sem": 0.0011708399979397655
+ },
+ "pickscore": {
+  "mean": 22.591081619262695,
+  "sem": 0.047346509993076324
+ },
+ "clip_diversity": {
+  "mean": 0.11374275386333466,
+  "sem": 0.004165579564869404
+ },
+ "drift": {
+  "mean": 0.9148840308189392,
+  "sem": 0.006803011056035757
+ },
+ "drift_low_frac": {
+  "mean": 0.6429954171180725,
+  "sem": 0.0033701895736157894
+ },
+ "drift_high_frac": {
+  "mean": 0.11277973651885986,
+  "sem": 0.0012033535167574883
+ }
+}

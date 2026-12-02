@@ -1,0 +1,14 @@
+extends: sd3_pickscore_small_art_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art-1up-lr3e4
+algorithm:
+  options:
+    updates_per_rollout: 1
+training:
+  learning_rate: 0.0003
+  max_updates: 150
+evaluation:
+  every_updates: 50
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_1up_lr3e4
+  checkpoint_every: 50
+  checkpoint_at_updates: [150]

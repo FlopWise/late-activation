@@ -1,0 +1,9 @@
+extends: sd3_pickscore_small_shrink.yaml
+name: diffrl-sd3-pickscore-small-shrink-ema
+algorithm:
+  options:
+    evaluation_ema:
+      enabled: true
+      decay: 0.9
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_shrink_ema

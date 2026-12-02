@@ -1,0 +1,7 @@
+extends: sd3_pickscore_small_nft_beta05.yaml
+name: diffrl-sd3-pickscore-small-nft-split05
+algorithm:
+  options:
+    timestep_advantage_weights: [0.5, 0.5, 0.5, 0.5, 1, 1, 1, 1, 1, 1]
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_split05

@@ -1,0 +1,8 @@
+extends: sd3_pickscore_full_nft_sbfit.yaml
+name: diffrl-sd3-pickscore-full-nft-sbfit-mid
+algorithm:
+  options:
+    state_baseline:
+      weights: [0, 0, 0, 1, 1, 1, 1, 0, 0, 0]
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_full_nft_sbfit_mid

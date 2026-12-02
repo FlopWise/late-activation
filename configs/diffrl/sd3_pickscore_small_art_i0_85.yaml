@@ -1,0 +1,13 @@
+extends: sd3_pickscore_small_art_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art-i0-85
+algorithm:
+  options:
+    adapter_interval: [0.0, 0.85]
+sampling:
+  options:
+    train_timesteps: [4, 5, 6, 7, 8, 9]
+training:
+  timestep_selection: configured
+runtime:
+  checkpoint_at_updates: []
+  output_dir: ${RUNS}/sd3_pickscore_small_art_i0_85

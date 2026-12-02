@@ -1,0 +1,7 @@
+extends: sd3_pickscore_small_schedule_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-schedule-rn-lr15e5
+algorithm:
+  options:
+    training_states: renoised
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_schedule_rn_lr15e5

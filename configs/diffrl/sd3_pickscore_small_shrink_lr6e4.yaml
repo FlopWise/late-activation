@@ -1,0 +1,6 @@
+extends: sd3_pickscore_small_shrink.yaml
+name: diffrl-sd3-pickscore-small-shrink-lr6e4
+training:
+  learning_rate: 0.0006
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_shrink_lr6e4

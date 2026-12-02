@@ -1,0 +1,10 @@
+extends: sd3_ocr_small_art.yaml
+name: diffrl-sd3-ocr-small-art-rn-ref
+algorithm:
+  options:
+    training_states: renoised
+    reference:
+      rate: 0.005
+      maximum: 0.9
+runtime:
+  output_dir: ${RUNS}/sd3_ocr_small_art_rn_ref

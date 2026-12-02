@@ -1,0 +1,18 @@
+\begin{tabular}{lcrrrrrr}
+\toprule
+ & & & \multicolumn{3}{c}{Diversity} & \multicolumn{2}{c}{Vendi} \\
+\cmidrule(lr){4-6} \cmidrule(lr){7-8}
+Sampling & Passes & $\Delta$Pick & Lat. & CLIP & DINO & CLIP & DINO \\
+\midrule
+Base model & 1 & 0.00 & 1.073 & 0.275 & 0.586 & 3.45 & 8.24 \\
+NFT, full path & 1 & 3.38 & 0.729 & 0.097 & 0.185 & 1.70 & 2.48 \\
+\midrule
+Ours, $\tau = 0.96$ & 1 & 3.22 & \textbf{0.881} & \textbf{0.123} & \textbf{0.243} & \textbf{1.90} & 3.04 \\
+AIG-u, $p = 0.25$ & 2 & 3.20 & 0.817 & \textbf{0.123} & 0.241 & \textbf{1.90} & \textbf{3.05} \\
+Velocity weight $0.75$ & 2 & 3.23 & 0.748 & 0.115 & 0.218 & 1.84 & 2.81 \\
+LoRA scale $0.75$ & 1 & 3.13 & 0.774 & 0.109 & 0.212 & 1.80 & 2.74 \\
+AIG-u on LoRA, $p = 0.25$ & 1 & 3.11 & 0.847 & 0.119 & 0.232 & 1.87 & 2.94 \\
+\midrule
+Ours, $\tau = 0.85$ & 1 & 2.56 & 1.009 & 0.182 & 0.359 & 2.45 & 4.48 \\
+\bottomrule
+\end{tabular}

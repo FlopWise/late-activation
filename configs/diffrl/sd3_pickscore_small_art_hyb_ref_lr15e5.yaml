@@ -1,0 +1,9 @@
+extends: sd3_pickscore_small_art_hyb_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art-hyb-ref-lr15e5
+algorithm:
+  options:
+    reference:
+      rate: 0.005
+      maximum: 0.9
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_hyb_ref_lr15e5

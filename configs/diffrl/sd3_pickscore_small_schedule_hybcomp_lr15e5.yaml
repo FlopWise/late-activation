@@ -1,0 +1,10 @@
+extends: sd3_pickscore_small_schedule_rn_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-schedule_hybcomp_lr15e5
+algorithm:
+  options:
+    hybrid:
+      sample_weights: [0, 0.76, 0.83, 0.92, 0.97, 0.985, 1, 1, 1, 1]
+    loss:
+      direction_normalization: none
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_schedule_hybcomp_lr15e5

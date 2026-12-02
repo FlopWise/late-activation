@@ -1,0 +1,13 @@
+extends:
+  - ../paper/image/sd3_pickscore_nft_ema.yaml
+name: diffrl-sd3-pickscore-full-nft
+training:
+  max_updates: 500
+evaluation:
+  every_updates: 50
+  at_updates: []
+runtime:
+  log: jsonl
+  output_dir: ${RUNS}/sd3_pickscore_full_nft
+  checkpoint_every: 50
+  checkpoint_at_updates: []

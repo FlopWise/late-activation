@@ -1,0 +1,10 @@
+extends: sd3_pickscore_small_nft.yaml
+name: diffrl-sd3-pickscore-small-nft-i30_85
+algorithm:
+  options:
+    adapter_interval: [0.3, 0.85]
+sampling:
+  options:
+    train_timestep_count: 4
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_i30_85

@@ -1,0 +1,8 @@
+extends: sd3_pickscore_small_nft.yaml
+name: diffrl-sd3-pickscore-small-nft-beta025
+algorithm:
+  options:
+    loss:
+      nft_beta: 0.25
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_beta025

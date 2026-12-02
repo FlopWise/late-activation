@@ -1,0 +1,6 @@
+extends: sd3_pickscore_small_schedule_skip_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-schedule-skip-lr9e5
+training:
+  learning_rate: 0.00009
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_schedule_skip_lr9e5

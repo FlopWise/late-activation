@@ -1,0 +1,45 @@
+{
+ "checkpoint": "runs/diffrl/sd3_pickscore_full_nft-s42/checkpoints/step-000000500-339caa35eb2041179339a09cd59593eb/shared.pt",
+ "ema": "nft_eval_ema",
+ "gate": "lora+aigu:0.5",
+ "cfg": null,
+ "prompts": 256,
+ "seeds": 4,
+ "steps": 40,
+ "diversity": {
+  "mean": 0.9462485313415527,
+  "sem": 0.012229694053530693
+ },
+ "clipscore": {
+  "mean": 27.568824768066406,
+  "sem": 0.15275785326957703
+ },
+ "hpsv2": {
+  "mean": 0.3187536895275116,
+  "sem": 0.001233573886565864
+ },
+ "pickscore": {
+  "mean": 22.87494659423828,
+  "sem": 0.050069231539964676
+ },
+ "clip_diversity": {
+  "mean": 0.15954558551311493,
+  "sem": 0.005367517005652189
+ },
+ "clip_vendi": {
+  "mean": 1.6230759620666504,
+  "sem": 0.01948930136859417
+ },
+ "drift": {
+  "mean": 0.5500242114067078,
+  "sem": 0.0033170892857015133
+ },
+ "drift_low_frac": {
+  "mean": 0.4986705482006073,
+  "sem": 0.0033510911744087934
+ },
+ "drift_high_frac": {
+  "mean": 0.18068325519561768,
+  "sem": 0.001733047654852271
+ }
+}

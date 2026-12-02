@@ -1,0 +1,23 @@
+\begin{tabular}{lrrr}
+\toprule
+Sampling & Evaluations / step & ms / image & vs.\ $\tau = 0.96$ \\
+\midrule
+Adapter merged into the weights & 1.00 & 607 & 0.86 \\
+Adapter on the full path & 1.00 & 691 & 0.98 \\
+Base model (adapter disabled) & 1.00 & 816 & 1.15 \\
+\midrule
+Late activation, $\tau = 0.98$ & 1.00 & 700 & 0.99 \\
+Late activation, $\tau = 0.96$ & 1.00 & 707 & 1.00 \\
+Late activation, $\tau = 0.85$ & 1.00 & 734 & 1.04 \\
+\quad merged at $\tau = 0.98$ & 1.00 & 608 & 0.86 \\
+\quad merged at $\tau = 0.96$ & 1.00 & 608 & 0.86 \\
+\quad merged at $\tau = 0.85$ & 1.00 & 608 & 0.86 \\
+\midrule
+Velocity weight $0.75$ & 2.00 & 1405 & 1.99 \\
+AIG-u, $p = 0.25$ & 1.98 & 1382 & 1.96 \\
+Ramp $0.93$--$0.99$ & 1.15 & 804 & 1.14 \\
+\midrule
+LoRA scale $0.75$ & 1.00 & 698 & 0.99 \\
+AIG-u on LoRA scale, $p = 0.25$ & 1.00 & 698 & 0.99 \\
+\bottomrule
+\end{tabular}

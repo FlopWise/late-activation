@@ -1,0 +1,11 @@
+extends: sd3_pickscore_small_nft.yaml
+name: diffrl-sd3-pickscore-small-nft-replay4
+algorithm:
+  options:
+    replay:
+      rollouts: 4
+sampling:
+  options:
+    train_timestep_count: 3
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_replay4

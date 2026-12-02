@@ -1,0 +1,6 @@
+extends: sd3_pickscore_small_nft_sbfit.yaml
+name: diffrl-sd3-pickscore-small-nft-sbfit-lr6e4
+training:
+  learning_rate: 0.0006
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_sbfit_lr6e4

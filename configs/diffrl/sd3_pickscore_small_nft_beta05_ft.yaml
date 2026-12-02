@@ -1,0 +1,12 @@
+extends: sd3_pickscore_small_nft_beta05.yaml
+name: diffrl-sd3-pickscore-small-nft-beta05-ft
+algorithm:
+  options:
+    init_checkpoint:
+      path: ${RUNS}/sd3_pickscore_small_nft_beta05-s{seed}/checkpoints/step-000000300-*/shared.pt
+training:
+  max_updates: 50
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_nft_beta05_ft
+  checkpoint_every: 25
+  checkpoint_at_updates: [50]

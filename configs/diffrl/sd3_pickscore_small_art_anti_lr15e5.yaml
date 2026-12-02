@@ -1,0 +1,7 @@
+extends: sd3_pickscore_small_art_lr15e5.yaml
+name: diffrl-sd3-pickscore-small-art-anti-lr15e5
+sampling:
+  options:
+    antithetic: true
+runtime:
+  output_dir: ${RUNS}/sd3_pickscore_small_art_anti_lr15e5
