@@ -2,9 +2,9 @@
 
 Runguo Li¹·\*, Zijia Wang², Minglei Wang³, Aizierjiang Aiersilan⁴, Liang He⁵, Xi Xiao⁶, Zixia Wang⁷, Dezhen Lu⁸, Qingpo Wu⁹
 
-¹ University of Illinois Urbana-Champaign · ² University of Oxford · ³ University of Science and Technology of China · ⁴ George Washington University · ⁵ Tongji University · ⁶ University of Alabama at Birmingham · ⁷ University of Exeter · ⁸ Eberhard-Karls-Universität Tübingen · ⁹ Peking University
+¹UIUC · ²University of Oxford · ³University of Science and Technology of China · ⁴George Washington University · ⁵Tongji University · ⁶University of Alabama at Birmingham · ⁷University of Exeter · ⁸Eberhard-Karls-Universität Tübingen · ⁹Peking University
 
-\* Corresponding author: Runguo Li, runguol2@illinois.edu
+\* Corresponding author: Runguo Li
 
 Paper: arXiv link to be added · Project page: to be added · Models: not released yet
 

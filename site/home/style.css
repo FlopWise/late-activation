@@ -30,6 +30,9 @@ a { color: var(--acc); }
 .hero { padding: 72px 0 56px; }
 .hero__grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
 .hero__h { font-size: clamp(30px, 4vw, 46px); line-height: 1.12; color: var(--ink); margin: 0 0 16px; letter-spacing: -.01em; }
+.authors { font-size: 16px; color: var(--ink); margin: 0 0 6px; }
+.affil { font-size: 13px; color: var(--mid); margin: 0 0 20px; line-height: 1.5; }
+.authors sup, .affil sup { font-size: 75%; }
 .hero__sub { font-size: 18px; color: var(--mid); margin: 0 0 24px; }
 .hero__cta { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 28px; }
 .pillars { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
